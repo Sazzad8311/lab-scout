@@ -2,6 +2,833 @@
   "lastSearch": "2026-12-21",
   "openings": [
     {
+      "id": "umn-crouch-conifers-27",
+      "university": "University of Minnesota",
+      "country": "USA",
+      "city": "Saint Paul, MN",
+      "professor": "Connor Crouch",
+      "lab": "Forest Resources, Natural Resources Science and Management",
+      "degrees": [
+        "MS"
+      ],
+      "fields": [
+        "Environment",
+        "Agriculture",
+        "Life sciences"
+      ],
+      "tags": [
+        "Forest regeneration",
+        "Remote sensing"
+      ],
+      "description": "Compare aerial seeding and harvest patterns in lowland conifer forests using Minnesota inventory records, new field surveys and remote sensing.",
+      "source": "https://nrsm.umn.edu/sites/nrsm.umn.edu/files/2026-12/MS%20Assistantship%20Fall%202027_UMN%20lowland%20conifer%20regeneration.pdf",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "NRSM opportunities",
+          "url": "https://nrsm.umn.edu/prospective-students/opportunities"
+        },
+        {
+          "label": "Faculty profile",
+          "url": "https://forestry.umn.edu/people/connor-crouch"
+        },
+        {
+          "label": "Graduate admission",
+          "url": "https://nrsm.umn.edu/prospective-students/admission-requirements"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "US$30,000/yr",
+      "international": "Unspecified",
+      "dates": [
+        {
+          "date": "2026-12-15",
+          "label": "NRSM full fellowship consideration",
+          "kind": "priority"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Full consideration for the project",
+          "kind": "priority"
+        }
+      ],
+      "untilFilled": false,
+      "title": "Lowland conifer regeneration after seeding and harvest",
+      "start": "Fall 2027, possible summer fieldwork",
+      "fundingType": "Fully funded",
+      "researchAssistantship": true,
+      "funding": "The two-year research assistantship covers a US$30,000 annual stipend, a tuition waiver and health insurance. The separate full fellowship consideration date has passed.",
+      "eligibility": "A bachelor’s in forestry, natural resources, environmental science, ecology or a related field is required. Applicants need fieldwork, GIS, data analysis and communication skills and must be ready for demanding field conditions.",
+      "apply": "Apply to crouchc@umn.edu. Send one PDF with a cover letter of up to one page on fit and career goals, a CV or résumé, unofficial transcripts and phone numbers and emails for three professional references. Apply separately to NRSM, which reviews completed applications on a rolling basis."
+    },
+    {
+      "id": "sydney-oats-27",
+      "university": "University of Sydney",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Robert Park",
+      "lab": "School of Life and Environmental Sciences",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Agriculture",
+        "Life sciences"
+      ],
+      "tags": [
+        "Plant breeding",
+        "Oat genetics"
+      ],
+      "description": "Investigate inherited resistance to crown rust in mature oat plants as part of an Australian Research Council Linkage project.",
+      "source": "https://www.sydney.edu.au/scholarships/d/research-scholarship-science.html",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Project 3 (PDF)",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=3"
+        },
+        {
+          "label": "Sydney 2027 RTP stipend rate",
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-domestic.html"
+        },
+        {
+          "label": "University research group",
+          "url": "https://www.sydney.edu.au/science/schools/school-of-life-and-environmental-sciences/research/cereal-rust-research.html"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "A$44,293/yr",
+      "international": "Unspecified",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "label": "Scholarship application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "start": "Confirm with faculty",
+      "fundingType": "Stipend",
+      "funding": "The project uses Sydney’s RTP stipend rate (A$44,293 for 2027), indexed each January. The award covers up to 12 research periods, with a maximum of 14 and satisfactory progress required. Tuition is not promised. Count on amenities fees or single overseas health cover only if specified in the award letter.",
+      "title": "Genetics of crown rust resistance in oats",
+      "apply": "Use the Faculty of Science scholarship form SC6023 and select project 3. You can apply before admission. The award requires an unconditional offer or current full-time PhD enrolment in the faculty.",
+      "eligibility": "A background in plant pathology, genetics or plant breeding is required. The project includes laboratory, greenhouse and field research."
+    },
+    {
+      "id": "sydney-prejudice-27",
+      "university": "University of Sydney",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Ilan Dar Nimrod",
+      "lab": "School of Psychology",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Social psychology",
+        "Prejudice"
+      ],
+      "description": "Test whether challenging rigid ideas about racial categories reduces stereotyping. Experiments in Australia and Canada will also examine how long any effects last.",
+      "source": "https://www.sydney.edu.au/scholarships/d/research-scholarship-science.html",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Project 5 (PDF)",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=5"
+        },
+        {
+          "label": "Sydney 2027 RTP stipend rate",
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-domestic.html"
+        },
+        {
+          "label": "Psychology research group",
+          "url": "https://www.sydney.edu.au/science/schools/school-of-psychology/research/social-cognition-individual-differences.html"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "A$44,293/yr",
+      "international": "Unspecified",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "label": "Scholarship application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "start": "Confirm with faculty",
+      "fundingType": "Stipend",
+      "funding": "The project uses Sydney’s RTP stipend rate (A$44,293 for 2027), indexed each January. The award covers up to 12 research periods, with a maximum of 14 and satisfactory progress required. Tuition is not promised. Count on amenities fees or single overseas health cover only if specified in the award letter.",
+      "title": "Racial categories and prejudice reduction",
+      "apply": "Use the Faculty of Science scholarship form SC6023 and select project 5. You can apply before admission. The award requires an unconditional offer or current full-time PhD enrolment in the faculty.",
+      "eligibility": "An academic background in a related discipline is required. The research includes experimental design and statistical modelling."
+    },
+    {
+      "id": "isu-clem-pollinators-phd-27",
+      "university": "Illinois State University",
+      "country": "USA",
+      "city": "Normal, IL",
+      "professor": "Scott Clem",
+      "lab": "Clem Lab, School of Biological Sciences",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences",
+        "Agriculture"
+      ],
+      "tags": [
+        "Pollinators",
+        "Insect ecology"
+      ],
+      "description": "Study how flies pollinate specialty crops in Illinois using field observations and molecular methods. The project involves growers and extension staff.",
+      "source": "https://environment.uw.edu/opportunities/graduate-position-fly-pollinator-ecology/",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://biology.illinoisstate.edu/faculty-staff/profile/?ulid=csclem2"
+        },
+        {
+          "label": "Clem Lab",
+          "url": "https://c-scott-clem-entomology.me/"
+        },
+        {
+          "label": "School funding policies",
+          "url": "https://biology.illinoisstate.edu/academics/financial/"
+        },
+        {
+          "label": "PhD requirements and deadlines",
+          "url": "https://illinoisstate.edu/academics/biological-sciences-doctorate/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "~US$2,300/mo",
+      "international": "Unspecified",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "label": "Project application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": true,
+      "title": "Fly pollination in specialty crops (PhD)",
+      "start": "Fall 2027 admission, summer research start preferred",
+      "fundingType": "Assistantship",
+      "researchAssistantship": true,
+      "funding": "One position across the two degrees. The PhD combines RA and TA appointments, typically ~US$2,300/mo for up to five years, full tuition waiver and health insurance with satisfactory progress. Research and conference travel funds are available. Confirm summer pay separately.",
+      "eligibility": "An MS or equivalent research experience in biology, ecology, entomology or a related area is required. Show research productivity and readiness to start immediately. Insect identification, fieldwork and statistics are valued.",
+      "apply": "Email clemlabapplications@gmail.com a CV, about one page on research experience, interests, career goals and project fit, and contacts for three professional references. Rolling review may fill the role early. Submit the separate fall application by February 1. The program has no summer admissions."
+    },
+    {
+      "id": "isu-clem-pollinators-ms-27",
+      "university": "Illinois State University",
+      "country": "USA",
+      "city": "Normal, IL",
+      "professor": "Scott Clem",
+      "lab": "Clem Lab, School of Biological Sciences",
+      "degrees": [
+        "MS"
+      ],
+      "fields": [
+        "Life sciences",
+        "Agriculture"
+      ],
+      "tags": [
+        "Pollinators",
+        "Insect ecology"
+      ],
+      "description": "Study how flies pollinate specialty crops in Illinois using field observations and molecular methods. The project involves growers and extension staff.",
+      "source": "https://environment.uw.edu/opportunities/graduate-position-fly-pollinator-ecology/",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://biology.illinoisstate.edu/faculty-staff/profile/?ulid=csclem2"
+        },
+        {
+          "label": "Clem Lab",
+          "url": "https://c-scott-clem-entomology.me/"
+        },
+        {
+          "label": "School funding policies",
+          "url": "https://biology.illinoisstate.edu/academics/financial/"
+        },
+        {
+          "label": "MS requirements and deadlines",
+          "url": "https://illinoisstate.edu/academics/biological-sciences-masters/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "~US$1,550/mo",
+      "international": "Unspecified",
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "label": "Project application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": true,
+      "title": "Fly pollination in specialty crops (MS)",
+      "start": "Fall 2027 admission, summer research start preferred",
+      "fundingType": "Assistantship",
+      "researchAssistantship": true,
+      "funding": "One position across the two degrees. The MS combines RA and TA appointments, typically ~US$1,550/mo for up to 2.5 years, full tuition waiver and health insurance with satisfactory progress. Research and conference travel funds are available. Confirm summer pay separately.",
+      "eligibility": "A BSc plus advanced research experience in biology, ecology, entomology or a related area is required. Show research productivity and readiness to start immediately. Insect identification, fieldwork and statistics are valued.",
+      "apply": "Email clemlabapplications@gmail.com a CV, about one page on research experience, interests, career goals and project fit, and contacts for three professional references. Rolling review may fill the role early. Submit the separate fall application by February 1. The program has no summer admissions."
+    },
+    {
+      "id": "carleton-nguyen-trees-27",
+      "university": "Carleton University",
+      "country": "Canada",
+      "city": "Ottawa, ON",
+      "professor": "Vivian Nguyen",
+      "lab": "Social Ecology Lab and Carleton University Happiness Laboratory",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Social sciences",
+        "Health sciences"
+      ],
+      "tags": [
+        "Environmental psychology",
+        "Virtual reality"
+      ],
+      "description": "With co-supervisor John Zelenski, study how planted trees and biodiversity affect human well-being using virtual reality and field studies in Ottawa and Gatineau.",
+      "source": "https://socialecology.ca/phd-opportunity-trees-biodiversity-and-human-well-being-in-a-changing-world/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Biology deadlines",
+          "url": "https://carleton.ca/biology/admissions/"
+        },
+        {
+          "label": "Psychology PhD deadlines",
+          "url": "https://graduate.carleton.ca/program/psychology-doctoral-programs/"
+        },
+        {
+          "label": "Zelenski lab",
+          "url": "https://carleton.ca/happinesslab/interested-in-joining-us/"
+        },
+        {
+          "label": "Nguyen profile",
+          "url": "https://carleton.ca/biology/people/https-viviannguyen18-wixsite-com-serac/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "",
+      "international": "Unspecified",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "label": "Summer Biology, international",
+          "kind": "due"
+        },
+        {
+          "date": "2027-01-10",
+          "label": "Psychology PhD",
+          "kind": "due"
+        },
+        {
+          "date": "2027-03-01",
+          "label": "Fall Biology, international",
+          "kind": "due"
+        },
+        {
+          "date": "2027-03-15",
+          "label": "Summer Biology, domestic",
+          "kind": "due"
+        },
+        {
+          "date": "2027-07-01",
+          "label": "Fall Biology, domestic at latest",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": true,
+      "fundingType": "Conditional",
+      "funding": "The lab offers a fully funded PhD subject to admission. It warns that current funds fall short of international tuition and living costs in Ottawa. No amount is stated.",
+      "title": "Tree planting, biodiversity and well-being",
+      "start": "Summer 2027 preferred, flexible by program",
+      "eligibility": "Canadian citizens and permanent residents are preferred. A relevant master’s completed or near completion and experience with social science methods are expected. Psychology has fall and winter entry. The Biology international deadline for summer has passed.",
+      "apply": "Contact vivian.nguyen@carleton.ca with a cover letter on interest and experience, CV, transcripts (unofficial accepted initially) and contacts for two or three academic references. Agree on Biology or Psychology and the start term before applying. The lab may fill the project early."
+    },
+    {
+      "id": "mcgill-chmura-marsh-27",
+      "university": "McGill University",
+      "country": "Canada",
+      "city": "Montréal, QC",
+      "professor": "Gail Chmura",
+      "lab": "Geography, Chmura Lab",
+      "degrees": [
+        "MSc"
+      ],
+      "fields": [
+        "Environment",
+        "Life sciences"
+      ],
+      "tags": [
+        "Salt marshes",
+        "Soil carbon"
+      ],
+      "description": "Measure how removing invasive reeds affects decomposition, soil carbon and greenhouse gas emissions in eastern Canadian salt marshes.",
+      "source": "https://www.mcgill.ca/geography/graduate/recruitment",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.mcgill.ca/geography/chmura"
+        },
+        {
+          "label": "Geography MSc admissions",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-msc"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "",
+      "international": "Domestic only",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "label": "McGill application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "title": "Climate effects of invasive reed removal",
+      "start": "Late spring 2027 fieldwork, fall admission",
+      "fundingType": "Funded",
+      "funding": "Environment and Climate Change Canada funds the project. The notice gives no stipend amount or tuition coverage.",
+      "eligibility": "Funding is restricted to Canadian citizens and permanent residents. Funding and fieldwork must begin in late spring 2027.",
+      "apply": "Send an unofficial transcript and résumé to gail.chmura@mcgill.ca for initial screening. Submit a separate McGill Geography application by January 15."
+    },
+    {
+      "id": "uidaho-inext-27",
+      "university": "University of Idaho",
+      "country": "USA",
+      "city": "Moscow, ID",
+      "professor": "Balakumar Muniandi",
+      "lab": "iNEXT Lab, Electrical and Computer Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Computer science"
+      ],
+      "tags": [
+        "Mixed-signal circuits",
+        "Edge AI"
+      ],
+      "description": "Design integrated circuits for biosensors or develop chips for running AI models on edge devices.",
+      "source": "https://www.linkedin.com/posts/balakumar-muniandi-ph-d-63683b15_phd-positions-available-spring-2027-fall-activity-7498884399959027713--0ne",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.uidaho.edu/people/bmuniandi"
+        },
+        {
+          "label": "Electrical Engineering PhD",
+          "url": "https://www.uidaho.edu/academics/degree-finder/electrical-engr-phd"
+        },
+        {
+          "label": "Application and funding dates",
+          "url": "https://www.uidaho.edu/graduate-studies/admissions/application-and-deadlines"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "",
+      "international": "International welcome",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "label": "Apply before this date for full funding consideration",
+          "kind": "priority"
+        },
+        {
+          "date": "2027-07-30",
+          "label": "Recommended domestic submission",
+          "kind": "priority"
+        }
+      ],
+      "untilFilled": false,
+      "timezone": "America/Los_Angeles",
+      "title": "Biosensor circuits and edge AI hardware",
+      "start": "Fall 2027",
+      "researchAssistantship": true,
+      "fundingType": "Conditional",
+      "funding": "Qualified students may receive an RA or TA and tuition support. The lab does not guarantee an award or specify a stipend or tuition share.",
+      "eligibility": "The PhD accepts international applications. A relevant bachelor’s and normally a 3.0 GPA are expected. The lab values circuit design, VLSI, FPGA or ASIC experience. Confirm funding eligibility with the supervisor.",
+      "apply": "Email bmuniandi@uidaho.edu. Use the subject “LastName – PhD Application – Spring/Fall 2027”. Send a CV, transcripts, research interests and relevant projects or publications for the fall intake. Apply separately to Electrical Engineering with three recommendations, a statement and English evidence when required. Apply before January 15 for full consideration. International applications are due April 15. July 30 is recommended for domestic applicants.",
+      "expires": "2027-07-30"
+    },
+    {
+      "id": "toronto-picard-msc-27",
+      "professor": "Colette Picard",
+      "university": "University of Toronto",
+      "city": "Toronto, ON",
+      "country": "Canada",
+      "lab": "Picard Lab, Cell and Systems Biology",
+      "degrees": [
+        "MSc"
+      ],
+      "fields": [
+        "Life sciences"
+      ],
+      "tags": [
+        "Plant development",
+        "Epigenetics"
+      ],
+      "description": "Picard plans to take one student across both degree routes, most likely an MSc student. Study the genetic control of pollen development or responses to stress using molecular or computational approaches.",
+      "source": "https://picard.csb.utoronto.ca/joinus/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Cell and Systems Biology graduate program",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/"
+        },
+        {
+          "label": "Admission and deadlines",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/admissions/"
+        },
+        {
+          "label": "Stipend and teaching requirements",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/financial-support-scholarships/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "",
+      "international": "Domestic only",
+      "dates": [
+        {
+          "date": "2027-01-25",
+          "label": "Complete application and supporting documents",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "title": "Pollen development and stress responses (MSc)",
+      "start": "September 2027",
+      "fundingType": "Funded",
+      "funding": "Admitted students receive a base stipend plus tuition and fees for the first 20 months. Funding combines a fellowship, supervisor grants and 140 required teaching assistant hours. For comparison, 2026–27 rates were C$25,000 a year before tuition and fees. The 2027–28 rates are unconfirmed.",
+      "eligibility": "Domestic applicants only. A relevant bachelor’s with at least B+ in the final year and mid-B in the preceding year is required. Strong molecular, plant developmental or computational biology or genomics experience is expected.",
+      "apply": "Before applying, email colette.picard@utoronto.ca a CV, unofficial transcript, about 400 words on interests, experience and degree goals, plus scholarship eligibility and interest. Apply to Cell and Systems Biology early and follow up. Admission requires supervisor backing and funding. Places may fill early."
+    },
+    {
+      "id": "toronto-picard-phd-27",
+      "professor": "Colette Picard",
+      "university": "University of Toronto",
+      "city": "Toronto, ON",
+      "country": "Canada",
+      "lab": "Picard Lab, Cell and Systems Biology",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences"
+      ],
+      "tags": [
+        "Plant development",
+        "Epigenetics"
+      ],
+      "description": "Picard plans to take one student across both degree routes, most likely an MSc student. Study the genetic control of pollen development or responses to stress using molecular or computational approaches.",
+      "source": "https://picard.csb.utoronto.ca/joinus/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Cell and Systems Biology graduate program",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/"
+        },
+        {
+          "label": "Admission and deadlines",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/admissions/"
+        },
+        {
+          "label": "Stipend and teaching requirements",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/financial-support-scholarships/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "",
+      "international": "International welcome",
+      "dates": [
+        {
+          "date": "2027-01-25",
+          "label": "Complete application and supporting documents",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "title": "Pollen development and stress responses (PhD)",
+      "start": "September 2027",
+      "fundingType": "Funded",
+      "funding": "Admitted students receive a base stipend plus tuition and fees for four years, or five for direct entry. Funding combines a fellowship, supervisor grants and 140 required teaching assistant hours. For comparison, 2026–27 rates were about C$31,500 a year plus C$948 for international UHIP. The 2027–28 rates are unconfirmed.",
+      "eligibility": "Only exceptional candidates considered. Minimum A− in an MSc or equivalent, or an exceptional BSc with at least A− for direct entry. Few international places are funded across the department. Strong molecular, plant developmental or computational biology or genomics experience is expected.",
+      "apply": "Before applying, email colette.picard@utoronto.ca a CV, unofficial transcript, about 400 words on interests, experience and degree goals, plus scholarship eligibility and interest. Apply to Cell and Systems Biology early and follow up. Admission requires supervisor backing and funding. Places may fill early."
+    },
+    {
+      "id": "mq-cao-learning-27",
+      "university": "Macquarie University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Longbing Cao",
+      "lab": "AI Lab, Frontier AI Research Centre",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Computer science",
+        "Mathematics"
+      ],
+      "tags": [
+        "Decentralised learning",
+        "Statistical modelling"
+      ],
+      "description": "Develop machine learning methods for decentralised systems where each participant observes data with a different distribution.",
+      "source": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/variational-decentralised-learning",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Direct PhD entry",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+        },
+        {
+          "label": "Research degree application",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "A$40,900/yr",
+      "international": "International welcome",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "label": "Scholarship application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "start": "Confirm with supervisor",
+      "fundingType": "Scholarship",
+      "funding": "The three-year full-time award includes an indexed A$40,900 annual stipend and a tuition fee offset or scholarship.",
+      "title": "Variational methods for decentralised learning",
+      "eligibility": "Requires published research, programming ability and a strong foundation in statistics, information theory and optimisation. Direct PhD entry requires substantial research and an MRes (75% in year two), MPhil or a two-year master’s with a major research component at 75% or above. English and proposal requirements apply.",
+      "apply": "Contact longbing.cao@mq.edu.au. Send selected publications, a CV and evidence of your research preparation and achievements before applying. Use the relevant scholarship reference (20268140, 20268141 or 20268142) in the university application."
+    },
+    {
+      "id": "mq-wang-zinc-27",
+      "university": "Macquarie University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Yuan Wang",
+      "lab": "School of Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Physical sciences"
+      ],
+      "tags": [
+        "Additive manufacturing",
+        "Zinc materials"
+      ],
+      "description": "Investigate how 3D printing changes the mechanical and electrochemical properties of zinc for biomedical and sustainable engineering.",
+      "source": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/arc-discovery-project-phd-scholarship",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Direct PhD entry",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+        },
+        {
+          "label": "Research degree application",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "A$40,900/yr",
+      "international": "International welcome",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "label": "Scholarship application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "start": "Confirm with supervisor",
+      "fundingType": "Scholarship",
+      "funding": "The three-year full-time award includes an indexed A$40,900 annual stipend and a tuition fee offset or scholarship.",
+      "title": "3D-printed zinc for biomedical engineering",
+      "eligibility": "Domestic candidates preferred. International candidates may apply. First-author publications are desirable. Direct PhD entry requires substantial research and an MRes (75% in year two), MPhil or a two-year master’s with a major research component at 75% or above. English and proposal requirements apply.",
+      "apply": "First email yuan.wang@mq.edu.au a CV and academic transcripts. Select the relevant scholarship reference in the university application. The page lists 20268977&T and 20268978."
+    },
+    {
+      "id": "mq-hanly-charging-27",
+      "university": "Macquarie University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Stephen Hanly",
+      "lab": "School of Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Mathematics"
+      ],
+      "tags": [
+        "Electric vehicles",
+        "Grid optimisation"
+      ],
+      "description": "Design controls for two-way charging of electric vehicles that respond to battery levels, changes in renewable power and local demand.",
+      "source": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/optimised-g2v-and-v2g-charging-of-electric-vehicles",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Direct PhD entry",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+        },
+        {
+          "label": "Research degree application",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "A$40,900/yr",
+      "international": "International only",
+      "dates": [
+        {
+          "date": "2027-03-01",
+          "label": "Scholarship application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "start": "Confirm with supervisor",
+      "fundingType": "Scholarship",
+      "funding": "The three-year full-time award includes an indexed A$40,900 annual stipend and a tuition fee offset or scholarship.",
+      "title": "Bidirectional charging for renewable power grids",
+      "eligibility": "International award. By application, complete an undergraduate major in electrical engineering, telecommunications, signal processing or applied mathematics. Optimisation, probability, MATLAB or Python and electrical networks are valued. Direct PhD entry requires substantial research and an MRes (75% in year two), MPhil or a two-year master’s with a major research component at 75% or above. English and proposal requirements apply.",
+      "apply": "Email stephen.hanly@mq.edu.au a CV, undergraduate and postgraduate transcripts, up to one page on research interests and contacts for two academic referees before applying. Use reference 20268147 in the university application."
+    },
+    {
+      "id": "mq-hanly-mobility-27",
+      "university": "Macquarie University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Stephen Hanly",
+      "lab": "School of Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Mathematics"
+      ],
+      "tags": [
+        "Vehicle mobility",
+        "Power networks"
+      ],
+      "description": "Combine electric vehicle trial data and mobility models to test how power distribution and transport networks can work better together.",
+      "source": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/co-optimisation-of-electricity-and-transport-networks",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Direct PhD entry",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+        },
+        {
+          "label": "Research degree application",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "A$40,900/yr",
+      "international": "Domestic only",
+      "dates": [
+        {
+          "date": "2027-04-30",
+          "label": "Domestic scholarship application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "start": "Confirm with supervisor",
+      "fundingType": "Scholarship",
+      "funding": "The three-year full-time award includes an indexed A$40,900 annual stipend and a tuition fee offset or scholarship.",
+      "title": "EV mobility and distribution network design",
+      "eligibility": "Australian citizens and permanent residents or New Zealand citizens only. By application, complete an undergraduate major in electrical engineering, telecommunications, signal processing or applied mathematics. Optimisation, probability, MATLAB or Python and electrical networks are valued. Direct PhD entry requires substantial research and an MRes (75% in year two), MPhil or a two-year master’s with a major research component at 75% or above. English and proposal requirements apply.",
+      "apply": "Email stephen.hanly@mq.edu.au a CV, undergraduate and postgraduate transcripts, up to one page on research interests and contacts for two academic referees before applying. Use reference 20268148 in the university application."
+    },
+    {
+      "id": "carleton-nguyen-fisheries-27",
+      "university": "Carleton University",
+      "country": "Canada",
+      "city": "Ottawa, ON",
+      "professor": "Vivian Nguyen",
+      "lab": "Social Ecology Lab",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Social sciences"
+      ],
+      "tags": [
+        "Fisheries management",
+        "Conflict resolution"
+      ],
+      "description": "Study conflicts in recreational fishing in Ontario cities. Work with community groups and fisheries managers to design ways to resolve disputes.",
+      "source": "https://socialecology.ca/phd-or-msc-ma-opportunity-understanding-and-resolving-conflict-in-urban-recreational-fisheries/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Lab opportunities and review process",
+          "url": "https://socialecology.ca/contact/"
+        },
+        {
+          "label": "Carleton profile",
+          "url": "https://carleton.ca/biology/people/https-viviannguyen18-wixsite-com-serac/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "amount": "",
+      "international": "Unspecified",
+      "dates": [],
+      "untilFilled": true,
+      "fundingType": "Conditional",
+      "funding": "The lab offers a fully funded PhD subject to admission. It warns that current funds fall short of international tuition and living costs in Ottawa. No amount is stated.",
+      "title": "Conflict in urban recreational fisheries",
+      "start": "Spring or fall 2027 preferred, flexible",
+      "eligibility": "Canadian citizens and permanent residents are preferred. A completed or nearly completed master’s in a related field such as geography, environmental studies or public policy is required. Community research experience is useful.",
+      "apply": "Send vivian.nguyen@carleton.ca a cover letter on interests and project fit, CV, unofficial transcripts and contacts for two or three references. Confirm the graduate program and its application deadline with Nguyen. The lab reviews applications as they arrive."
+    },
+    {
       "id": "mizzou-ohler-ra-27",
       "title": "Economics and policy of energy and water utilities",
       "university": "University of Missouri",
@@ -134,8 +961,8 @@
       "funding": "A$36,800 per year at the 2027 full-time rate for up to 3.5 years, full tuition fee offset for up to four years, plus relocation and thesis allowances.",
       "description": "Develop and validate dried blood spot lipidomics for cardiovascular risk scoring and broader metabolic-health applications.",
       "international": "International welcome",
-      "eligibility": "Open to Australian and New Zealand citizens, Australian permanent residents and international applicants. Candidates need PhD entry eligibility and a substantial research record; the university prioritises full-time campus-based applicants.",
-      "apply": "Use the Apply now button to submit an expression of interest for project PRO-2516354. Shortlisted candidates receive an invitation to submit the full PhD and scholarship application.",
+      "eligibility": "Australian and New Zealand citizens, Australian permanent residents and international applicants can apply. PhD entry rules apply. La Trobe prioritises full-time campus study and substantial research assessed at 75 or above on its research master’s scale.",
+      "apply": "Use Apply now for PRO-2516354 before the portal closes. The project may fill sooner. Upload your research interests and goals, transcripts, thesis or relevant publications and CV. No cover letter is required. Only the preferred applicant is invited to apply for admission and the scholarship.",
       "dates": [
         {
           "date": "2026-12-31",
@@ -143,55 +970,13 @@
           "kind": "due"
         }
       ],
-      "untilFilled": false,
+      "untilFilled": true,
       "source": "https://careers.pageuppeople.com/533/caw/en/job/572491/graduate-research-phd-project-scholarship-pro2516354-dried-blood-spot-lipidomics-for-cardiovascular-risk-and-metabolic-health",
       "sourceType": "University",
       "extra": [
         {
           "label": "La Trobe jobs page",
           "url": "https://jobs.latrobe.edu.au/en/jobs/graduate-research-phd-project-scholarship-pro-2516354-dried-blood-spot-lipidomics-for-cardiovascular-risk-and-metabolic-health-melbourne-bundoora-vic-australia"
-        }
-      ],
-      "added": "2026-12-21",
-      "checked": "2026-12-21"
-    },
-    {
-      "id": "scu-burton-phosphorus-27",
-      "title": "Recovering phosphorus from wastewater for fertiliser",
-      "university": "Southern Cross University",
-      "country": "Australia",
-      "city": "Lismore, NSW",
-      "timezone": "Australia/Sydney",
-      "professor": "Ed Burton",
-      "lab": "Environmental Geochemistry and Mineralogy",
-      "degrees": [
-        "PhD"
-      ],
-      "fields": [
-        "Environment",
-        "Agriculture",
-        "Engineering"
-      ],
-      "tags": [
-        "Phosphorus recovery",
-        "Soil chemistry"
-      ],
-      "start": "As soon as possible",
-      "fundingType": "Fully funded",
-      "amount": "A$35,550/yr",
-      "funding": "The university page lists the indexed 2027 RTP rate of A$35,550 per year for three years and three months, tax-free and paid fortnightly, and calls the position fully funded. The earlier LinkedIn post quoted the 2026 rate of A$34,315; the current university rate is used here.",
-      "description": "Study how Bauxsol made from bauxite residue can capture phosphorus from wastewater and release it as a slow-release fertiliser in soils.",
-      "international": "International welcome",
-      "eligibility": "Full-time applicants need PhD entry eligibility in geochemistry, mineralogy, soil or water chemistry, environmental science or engineering. The page lists IELTS 7.0 overall and in writing, with no band below 6.5, for applicants who must show English proficiency.",
-      "apply": "Email ed.burton@scu.edu.au a one-page cover letter, CV with qualifications, publications, experience and two referee contacts, plus English-language evidence if applicable.",
-      "dates": [],
-      "untilFilled": true,
-      "source": "https://www.scu.edu.au/graduate-school/scholarships/",
-      "sourceType": "University",
-      "extra": [
-        {
-          "label": "LinkedIn announcement",
-          "url": "https://www.linkedin.com/posts/ed-burton-71b39a37_phd-southerncrossuniversity-phosphorus-activity-7488316663117877248-rNEr"
         }
       ],
       "added": "2026-12-21",
@@ -250,10 +1035,14 @@
         {
           "label": "Department admission",
           "url": "https://geog.ku.edu/admission"
+        },
+        {
+          "label": "Geography PhD deadlines",
+          "url": "https://degrees.ku.edu/graduate/doctoral/geography/"
         }
       ],
       "added": "2026-12-20",
-      "checked": "2026-12-20"
+      "checked": "2026-12-21"
     },
     {
       "id": "utoronto-boodram-gismo-27",
@@ -696,7 +1485,13 @@
       "international": "Unspecified",
       "eligibility": "Experience with Python and spatial climate data is expected. The lab considers related bachelor’s degrees. Civil Engineering normally requires an engineering master’s, so check your admission route and deadline.",
       "apply": "Use the 2027F-GRA Research Interest Form on the lab page and select the project. Applications by email are excluded. Priority review has passed. The lab continues to review submissions until filled and directs selected applicants to the university.",
-      "dates": [],
+      "dates": [
+        {
+          "date": "2026-11-16",
+          "label": "Priority consideration, then rolling review",
+          "kind": "priority"
+        }
+      ],
       "untilFilled": true,
       "source": "https://hc2x.github.io/join/",
       "sourceType": "Lab",
@@ -715,7 +1510,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "timezone": "America/Winnipeg"
     },
     {
@@ -746,7 +1541,13 @@
       "international": "Unspecified",
       "eligibility": "The lab seeks Python, applied machine learning and geospatial computing skills. A relevant bachelor’s meets the lab’s minimum. Check the Civil Engineering deadline and its usual engineering master’s requirement.",
       "apply": "Use the 2027F-GRA Research Interest Form on the lab page and select the project. Applications by email are excluded. Priority review has passed. The lab continues to review submissions until filled and directs selected applicants to the university.",
-      "dates": [],
+      "dates": [
+        {
+          "date": "2026-11-16",
+          "label": "Priority consideration, then rolling review",
+          "kind": "priority"
+        }
+      ],
       "untilFilled": true,
       "source": "https://hc2x.github.io/join/",
       "sourceType": "Lab",
@@ -765,7 +1566,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "timezone": "America/Winnipeg"
     },
     {
@@ -878,10 +1679,14 @@
         {
           "label": "Mechanical engineering PhD",
           "url": "https://sc.edu/study/colleges_schools/graduate_school/apply/degree_programs-application-requirements/mechanical-engineering-phd/index.php"
+        },
+        {
+          "label": "University faculty profile",
+          "url": "https://www.sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/michail_katsigiannis.php"
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-21"
     },
     {
       "id": "rmit-hrt-readiness-27",
@@ -909,8 +1714,14 @@
       "description": "Assess whether construction companies are ready for people and robots to work together safely. Study which workplace practices help teams adopt the technology.",
       "international": "Unspecified",
       "eligibility": "You must be able to start by January 2027 and have construction experience, a relevant qualification and experience applying automation or technology in construction.",
-      "apply": "Check availability immediately with shine@rmit.edu.au. Identify the project and attach a CV describing your experience in construction and automation. The university gives a latest start month without an application deadline.",
-      "dates": [],
+      "apply": "Email shine@rmit.edu.au promptly. Name the readiness project and attach a CV detailing construction and automation experience. RMIT gives an eligibility cutoff and requires a start by January 2027.",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "label": "Scholarship eligibility ends",
+          "kind": "due"
+        }
+      ],
       "untilFilled": false,
       "source": "https://www.rmit.edu.au/scholarships/research/phd-scholarship-in-construction-organisations-readiness-for-healthy-safe-and-sustainable-implementation-of-hrt-solutions",
       "sourceType": "University",
@@ -921,7 +1732,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "expires": "2027-01-31"
     },
     {
@@ -962,7 +1773,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "expires": "2027-01-31"
     },
     {
@@ -1057,7 +1868,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "timezone": "America/Moncton"
     },
     {
@@ -1089,6 +1900,11 @@
       "apply": "Send your CV to c.salley@gwu.edu using “Graduate Student Research Opportunity - Fall 2027” as the subject. Apply through GW by January 15 and complete supporting materials by January 20.",
       "dates": [
         {
+          "date": "2026-12-01",
+          "label": "Priority admission",
+          "kind": "priority"
+        },
+        {
           "date": "2027-01-15",
           "label": "University application",
           "kind": "due"
@@ -1104,7 +1920,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-21"
     },
     {
       "id": "wsu-sha-27",
@@ -1128,7 +1944,7 @@
       "start": "2027 funding round",
       "fundingType": "Conditional",
       "amount": "~A$55,800/yr if approved",
-      "funding": "The professor estimates an annual stipend of about A$55,800 if the National Industry PhD scholarship is approved. The next round opens in February 2027. This is a call to prepare a joint application.",
+      "funding": "Sha estimates a minimum tax-free stipend of about A$55,800 per year only if the joint National Industry PhD application succeeds. The next round opens in February 2027. Fee coverage is unspecified.",
       "description": "Work with a university and industry team to develop high-temperature resin materials for aerospace composites.",
       "international": "Domestic only",
       "eligibility": "Sha requires Australian citizenship or permanent residence and a background in materials, mechanical, chemical, aerospace or related engineering. Western Sydney PhD admission requirements also apply.",
@@ -1148,7 +1964,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-21"
     },
     {
       "id": "albany-mlopt-27",
@@ -1231,8 +2047,8 @@
       "funding": "The group funds both degrees through awards and research and teaching assistantships. No amount is listed.",
       "description": "Use radar observations to map Arctic sea ice and distinguish how its physical properties affect satellite measurements.",
       "international": "Unspecified",
-      "eligibility": "Both routes require programming skills. The MSc gives preference to Canadian citizens and permanent residents. The PhD requires advanced radar experience.",
-      "apply": "Email mallik.mahmud@mcgill.ca with your background, proposed research, CV and unofficial transcript. Use the degree-specific subject line in the posting.",
+      "eligibility": "Both degrees require advanced programming. MSc applicants need a related BSc. Canadian citizens and permanent residents are preferred for the MSc. PhD applicants need a related MSc, radar experience including backscatter and polarimetry, scientific writing skills and interest in Arctic field campaigns.",
+      "apply": "Send one email to mallik.mahmud@mcgill.ca with subject “MSc application – sea ice radar” or “PhD application – sea ice radar”. Describe prior work and proposed research, attach a CV and unofficial transcript, then apply to Geography.",
       "dates": [
         {
           "date": "2027-01-15",
@@ -1258,7 +2074,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "researchAssistantship": true
     },
     {
@@ -1364,14 +2180,14 @@
       "description": "Use DNA and isotope analysis to study black bear populations at Sleeping Bear Dunes, working with local wildlife biologists.",
       "international": "International welcome",
       "eligibility": "A relevant bachelor’s degree is preferred. The team values statistics, mammal ecology and experience in remote fieldwork.",
-      "apply": "Use the lab’s online survey. Supply a cover letter, CV, transcript or course summary and contacts for three references.",
+      "apply": "Use the online survey with three reference contacts. Upload a PDF cover letter on research interests and experience, CV and transcript or course summary. Only finalists are instructed to apply formally to the Graduate School with reference letters.",
       "dates": [],
       "untilFilled": true,
       "source": "https://pauli.russell.wisc.edu/msc-position-sleeping-bear-dunes/",
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "researchAssistantship": true
     },
     {
@@ -1396,11 +2212,11 @@
       "start": "Confirm with faculty",
       "fundingType": "Stipend",
       "amount": "A$45,000/yr",
-      "funding": "Fixed annual stipend for up to 12 research periods with a possible two-period extension. This project does not list a tuition waiver.",
+      "funding": "A$45,000 a year fixed for up to 12 research periods, with a possible two-period extension. Progress requirements apply. No tuition waiver is specified. Only count amenities fees or single overseas health cover if listed in the offer.",
       "description": "Build statistical models of water quality across space and time to plan how catchments should be monitored.",
       "international": "Unspecified",
       "eligibility": "A quantitative background, statistical inference and programming skills in Python or R are relevant.",
-      "apply": "Apply through the Faculty of Science scholarship form (SC6023), selecting project 2. You need full-time admission or enrolment before you can receive the award.",
+      "apply": "Use the Faculty of Science scholarship form SC6023 and select project 2. You can apply before admission. The award requires an unconditional offer or current full-time PhD enrolment in the faculty.",
       "dates": [
         {
           "date": "2027-01-05",
@@ -1832,9 +2648,18 @@
       "untilFilled": false,
       "source": "https://www.mcgill.ca/civil/dominic-frigon",
       "sourceType": "University",
-      "extra": [],
+      "extra": [
+        {
+          "label": "Civil Engineering MSc dates",
+          "url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-msc"
+        },
+        {
+          "label": "Civil Engineering PhD dates",
+          "url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-phd"
+        }
+      ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-21"
     },
     {
       "id": "uq-blood-27",
@@ -1975,12 +2800,12 @@
       ],
       "start": "Confirm with faculty",
       "fundingType": "Stipend",
-      "amount": "",
-      "funding": "The stipend follows the university’s Research Training Program rate, indexed each January for up to 14 research periods. The project lists no other monetary benefits.",
+      "amount": "A$44,293/yr",
+      "funding": "The project uses Sydney’s RTP stipend rate (A$44,293 for 2027), indexed each January. The award covers up to 12 research periods, with a maximum of 14 and satisfactory progress required. Tuition is not promised. Count on amenities fees or single overseas health cover only if specified in the award letter.",
       "description": "Test whether changing the way people see differences between groups reduces stigma or makes it easier to disclose mental health struggles.",
       "international": "Unspecified",
       "eligibility": "A background in a related discipline is required. The project involves experiments and statistical modeling.",
-      "apply": "Apply through the Faculty of Science scholarship form (SC6023), selecting project 4. You need full-time admission or enrolment before you can receive the award.",
+      "apply": "Use the Faculty of Science scholarship form SC6023 and select project 4. You can apply before admission. The award requires an unconditional offer or current full-time PhD enrolment in the faculty.",
       "dates": [
         {
           "date": "2027-01-05",
@@ -1995,10 +2820,14 @@
         {
           "label": "Project 4 (PDF)",
           "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=3"
+        },
+        {
+          "label": "Sydney 2027 RTP stipend rate",
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-domestic.html"
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-20"
+      "checked": "2026-12-21"
     },
     {
       "id": "tcu-cabvi-27",
@@ -2088,39 +2917,46 @@
     },
     {
       "id": "scu-phosphorus-27",
-      "title": "Recovering phosphorus for fertilizer",
+      "title": "Recovering phosphorus from wastewater for fertiliser",
       "university": "Southern Cross University",
       "country": "Australia",
       "city": "Lismore, NSW",
       "professor": "Ed Burton",
-      "lab": "Environmental geochemistry",
+      "lab": "Environmental Geochemistry and Mineralogy",
       "degrees": [
         "PhD"
       ],
       "fields": [
         "Environment",
         "Agriculture",
-        "Physical sciences"
+        "Physical sciences",
+        "Engineering"
       ],
       "tags": [
-        "Water treatment",
-        "Geochemistry"
+        "Phosphorus recovery",
+        "Soil chemistry"
       ],
       "start": "As soon as possible",
-      "fundingType": "Stipend",
+      "fundingType": "Fully funded",
       "amount": "A$35,550/yr",
-      "funding": "Indexed annual stipend for three years and three months. Confirm tuition arrangements with the university.",
-      "description": "Study how a material made from bauxite residue captures phosphorus from wastewater and releases it into agricultural soils.",
+      "funding": "Southern Cross describes the PhD as fully funded. The 2027 stipend is A$35,550 a year, indexed, tax-free and paid fortnightly for three years and three months. The earlier post quoted the 2026 rate of A$34,315. Confirm tuition arrangements separately.",
+      "description": "Study how Bauxsol made from bauxite residue can capture phosphorus from wastewater and release it as a slow-release fertiliser in soils.",
       "international": "International welcome",
-      "eligibility": "Applicants need related research training at honours or research master’s level. International applicants must document English proficiency.",
-      "apply": "Find the project beginning From red mud to green crops. Email ed.burton@scu.edu.au a one-page cover letter and CV with two referees. Include English evidence if applicable.",
+      "eligibility": "Full-time PhD entry requires at least second-class honours, a research master’s or equivalent in geochemistry, mineralogy, soil or water chemistry, environmental science or engineering. If your first language is not English, IELTS Academic requires 7.0 in writing and in total, with no band below 6.5, or equivalent.",
+      "apply": "Look for “From red mud to green crops”. Email ed.burton@scu.edu.au a cover letter of up to one page on goals, experience and fit. Include a CV with qualifications, publications, experience and at least two referee contacts. International applicants must include English proficiency evidence.",
       "dates": [],
       "untilFilled": true,
       "source": "https://www.scu.edu.au/graduate-school/scholarships/",
       "sourceType": "University",
-      "extra": [],
+      "extra": [
+        {
+          "label": "LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/ed-burton-71b39a37_phd-southerncrossuniversity-phosphorus-activity-7488316663117877248-rNEr"
+        }
+      ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-21",
+      "timezone": "Australia/Sydney"
     },
     {
       "id": "maine-forest-27",
@@ -2220,12 +3056,12 @@
       ],
       "start": "Confirm with faculty",
       "fundingType": "Stipend",
-      "amount": "",
-      "funding": "The stipend follows the university’s Research Training Program rate, indexed each January for up to 14 research periods. The project lists no other monetary benefits.",
+      "amount": "A$44,293/yr",
+      "funding": "The project uses Sydney’s RTP stipend rate (A$44,293 for 2027), indexed each January. The award covers up to 12 research periods, with a maximum of 14 and satisfactory progress required. Tuition is not promised. Count on amenities fees or single overseas health cover only if specified in the award letter.",
       "description": "Use crop and farm management data to identify why grain quality varies within fields and how farmers can improve it.",
       "international": "Unspecified",
-      "eligibility": "The project seeks a background in agriculture or a related field and an interest in quantitative analysis.",
-      "apply": "Apply through the Faculty of Science scholarship form (SC6023), selecting project 1. You need full-time admission or enrolment before you can receive the award.",
+      "eligibility": "Applicants need a related agricultural science or agronomy background, an interest in precision crop production and quantitative skills. Spatial analysis and modelling experience or willingness to learn are required.",
+      "apply": "Use the Faculty of Science scholarship form SC6023 and select project 1. You can apply before admission. The award requires an unconditional offer or current full-time PhD enrolment in the faculty.",
       "dates": [
         {
           "date": "2027-01-05",
@@ -2240,10 +3076,14 @@
         {
           "label": "Project 1 (PDF)",
           "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=1"
+        },
+        {
+          "label": "Sydney 2027 RTP stipend rate",
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-domestic.html"
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-21"
     },
     {
       "id": "und-freshwater-27",
@@ -2348,12 +3188,12 @@
       ],
       "start": "Confirm with faculty",
       "fundingType": "Stipend",
-      "amount": "",
-      "funding": "The stipend follows the university’s Research Training Program rate, indexed each January for up to 14 research periods. The project lists no other monetary benefits.",
+      "amount": "A$44,293/yr",
+      "funding": "The project uses Sydney’s RTP stipend rate (A$44,293 for 2027), indexed each January. The award covers up to 12 research periods, with a maximum of 14 and satisfactory progress required. Tuition is not promised. Count on amenities fees or single overseas health cover only if specified in the award letter.",
       "description": "Study whether electrically driven catalysts can convert nitrogen from the air into useful compounds with water.",
       "international": "Unspecified",
       "eligibility": "A background in chemistry, chemical engineering or a related discipline is required. Materials characterization and catalysis experience are preferred.",
-      "apply": "Apply through the Faculty of Science scholarship form (SC6023), selecting project 6. You need full-time admission or enrolment before you can receive the award.",
+      "apply": "Use the Faculty of Science scholarship form SC6023 and select project 6. You can apply before admission. The award requires an unconditional offer or current full-time PhD enrolment in the faculty.",
       "dates": [
         {
           "date": "2027-01-05",
@@ -2368,10 +3208,14 @@
         {
           "label": "Project 6 (PDF)",
           "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=6"
+        },
+        {
+          "label": "Sydney 2027 RTP stipend rate",
+          "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-domestic.html"
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-21"
     },
     {
       "id": "usu-lakes-27",
@@ -2456,6 +3300,1155 @@
     }
   ],
   "professors": [
+    {
+      "id": "faculty-pauli",
+      "university": "University of Wisconsin–Madison",
+      "country": "USA",
+      "city": "Madison, WI",
+      "professor": "Jonathan Pauli",
+      "lab": "Pauli Lab",
+      "degrees": [
+        "MSc"
+      ],
+      "fields": [
+        "Life sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Wildlife ecology",
+        "Population biology"
+      ],
+      "description": "Use DNA and isotope analysis to study black bear populations at Sleeping Bear Dunes, working with local wildlife biologists.",
+      "source": "https://pauli.russell.wisc.edu/msc-position-sleeping-bear-dunes/",
+      "sourceType": "University",
+      "extra": [],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Program first",
+      "fundingNote": "The linked assistantship is for the black bear project. Other graduate funding is unconfirmed.",
+      "contact": "Use the online survey with three reference contacts. Upload a PDF cover letter on research interests and experience, CV and transcript or course summary. Only finalists are instructed to apply formally to the Graduate School with reference letters."
+    },
+    {
+      "id": "faculty-lee-donghoon",
+      "university": "University of Manitoba",
+      "country": "Canada",
+      "city": "Winnipeg, MB",
+      "professor": "Donghoon Lee",
+      "lab": "Hydroclimate–Society Lab",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Agriculture",
+        "Engineering",
+        "Social sciences"
+      ],
+      "tags": [
+        "Climate risk",
+        "Crop forecasting"
+      ],
+      "description": "Lee studies compound climate risks and disaster losses as well as satellite-based crop forecasting and the quality of agricultural statistics.",
+      "source": "https://hc2x.github.io/join/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/donghoon-lee-dr_two-funded-phd-positions-fall-2027-activity-7498590323812487169-4liH"
+        },
+        {
+          "label": "Full posting",
+          "url": "https://hc2x.github.io/pdfs/posting/PhD_Hydroclimate_Society_Lab_Fall_2027.pdf"
+        },
+        {
+          "label": "Civil engineering PhD",
+          "url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/civil-engineering-phd"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Program first",
+      "fundingNote": "The two advertised PhDs have rolling review after priority consideration until filled.",
+      "contact": "Use the lab’s 2027F-GRA Research Interest Form. Do not email applications. The lab interviews shortlisted candidates before directing successful applicants to the formal university application."
+    },
+    {
+      "id": "faculty-mahmud",
+      "university": "McGill University",
+      "country": "Canada",
+      "city": "Montréal, QC",
+      "professor": "Mallik Mahmud",
+      "lab": "Polar Remote Sensing Research Group",
+      "degrees": [
+        "PhD",
+        "MSc"
+      ],
+      "fields": [
+        "Environment",
+        "Physical sciences"
+      ],
+      "tags": [
+        "Remote sensing",
+        "Climate science"
+      ],
+      "description": "Use radar observations to map Arctic sea ice and distinguish how its physical properties affect satellite measurements.",
+      "source": "https://www.mcgill.ca/arcticresearch/join-us",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/mallikmahmud_dr-mallik-mahmuds-lab-activity-7498790026948993024-JdP_"
+        },
+        {
+          "label": "MSc dates",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-msc"
+        },
+        {
+          "label": "PhD dates",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-phd"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "mallik.mahmud@mcgill.ca",
+      "fundingNote": "The linked sea ice MSc and PhD combine awards with research and teaching assistantships.",
+      "contact": "Send one email to mallik.mahmud@mcgill.ca with subject “MSc application – sea ice radar” or “PhD application – sea ice radar”. Describe prior work and proposed research, attach a CV and unofficial transcript, then apply to Geography."
+    },
+    {
+      "id": "faculty-salley",
+      "university": "George Washington University",
+      "country": "USA",
+      "city": "Washington, DC",
+      "professor": "Christin J. Salley",
+      "lab": "Engineering Management and Systems Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Social sciences"
+      ],
+      "tags": [
+        "Emergency management",
+        "Applied AI"
+      ],
+      "description": "Study how communities exchange information during emergencies or build AI tools that help emergency managers respond to disasters.",
+      "source": "https://www.linkedin.com/posts/christin-j-salley-phd-mse-35b01911a_i-am-recruiting-a-fully-funded-tuition-activity-7492639738592563200-iLZb",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Doctoral deadlines",
+          "url": "https://graduate.engineering.gwu.edu/doctoral-admissions-requirements"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "c.salley@gwu.edu",
+      "past": "The same advertisement included spring 2027 entry. Its standard deadline has passed.",
+      "fundingNote": "Tuition and stipend are offered for the linked PhD while available.",
+      "contact": "For fall 2027, send a CV using the subject “Graduate Student Research Opportunity - Fall 2027”. Also complete the GW application by the university deadline."
+    },
+    {
+      "id": "faculty-katsigiannis",
+      "university": "University of South Carolina",
+      "country": "USA",
+      "city": "Columbia, SC",
+      "professor": "Michail Katsigiannis",
+      "lab": "MOSAIC Lab",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Computer science"
+      ],
+      "tags": [
+        "Digital twins",
+        "Robotics"
+      ],
+      "description": "Build models of manufacturing lines that respond to sensor data in real time. Projects include robot control and decision support for production teams.",
+      "source": "https://mkatsigiannis.github.io/mosaic-lab/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/mkatsigiannis_phd-student-advertisement-document-activity-7503550281478225920-y7Di"
+        },
+        {
+          "label": "Mechanical engineering PhD",
+          "url": "https://sc.edu/study/colleges_schools/graduate_school/apply/degree_programs-application-requirements/mechanical-engineering-phd/index.php"
+        },
+        {
+          "label": "University faculty profile",
+          "url": "https://www.sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/michail_katsigiannis.php"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "mkatsigiannis@sc.edu",
+      "past": "The lab also recruited for spring 2027. Its admission dates have passed.",
+      "fundingNote": "The lab lists two assistantships with stipend and tuition support for two years. Later support is expected subject to progress.",
+      "contact": "Before applying to the Mechanical Engineering PhD, email your CV, unofficial transcripts, up to one page on your preferred research area and why, plus links to code, models, a thesis or other work."
+    },
+    {
+      "id": "faculty-sha",
+      "university": "Western Sydney University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Zhao Sha",
+      "lab": "School of Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Physical sciences"
+      ],
+      "tags": [
+        "Composite materials",
+        "Manufacturing"
+      ],
+      "description": "Work with a university and industry team to develop high-temperature resin materials for aerospace composites.",
+      "source": "https://www.linkedin.com/posts/zhao-sha-3ba6a457_phd-scholarship-industryphd-activity-7490716419022807040-Jm67",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://researchers.westernsydney.edu.au/en/persons/zhao-sha/"
+        },
+        {
+          "label": "Round 9 timing",
+          "url": "https://www.education.gov.au/national-industry-phd-program/announcements/national-industry-phd-program-round-8-outcomes-announced"
+        },
+        {
+          "label": "Earlier LinkedIn scholarship round",
+          "url": "https://www.linkedin.com/posts/zhao-sha-3ba6a457_phd-phdscholarship-researchscholarship-activity-7508327210789969921-1IRF"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "z.sha@westernsydney.edu.au",
+      "past": "The separate spring scholarship release for early 2027 composites and energy storage projects has closed.",
+      "fundingNote": "The aerospace project requires a successful industry scholarship application.",
+      "contact": "For the joint industry PhD application, Australian citizens or permanent residents can send a CV, transcript and short introduction by email or LinkedIn."
+    },
+    {
+      "id": "faculty-grenfell",
+      "university": "Adelaide University",
+      "country": "Australia",
+      "city": "Adelaide, SA",
+      "professor": "Laura Grenfell",
+      "lab": "School of Law",
+      "degrees": [
+        "Master’s",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Human rights law",
+        "Comparative public law"
+      ],
+      "description": "Grenfell studies human rights scrutiny of legislation, public law and justice after conflict.",
+      "source": "https://researchers.adelaide.edu.au/profile/laura.grenfell",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Past LinkedIn recruitment",
+          "url": "https://www.linkedin.com/posts/laura-grenfell-aa03442_doctor-of-philosophy-activity-7502900787426021379-Vrls"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "laura.grenfell@adelaide.edu.au",
+      "past": "The earlier scholarship round for First Nations rights and international investment law (SRTSR0240) has closed.",
+      "fundingNote": "Check funding separately for new proposals.",
+      "contact": "Email to discuss availability for supervision and your law research topic."
+    },
+    {
+      "id": "faculty-virani",
+      "university": "Flinders University",
+      "country": "Australia",
+      "city": "Adelaide, SA",
+      "professor": "Altaf Virani",
+      "lab": "Public Policy and Public Management",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Comparative public policy",
+        "Public services"
+      ],
+      "description": "Virani compares how governments design policies, deliver public services and address unequal outcomes.",
+      "source": "https://researchnow.flinders.edu.au/en/persons/altaf-virani/",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Staff directory",
+          "url": "https://www.flinders.edu.au/people/altaf.virani"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "altaf.virani@flinders.edu.au",
+      "fundingNote": "The invitation gives no scholarship terms.",
+      "contact": "Send your proposed PhD idea or describe your interests to discuss how they fit his research."
+    },
+    {
+      "id": "faculty-boulard",
+      "university": "James Cook University",
+      "country": "Australia",
+      "city": "Townsville, QLD",
+      "professor": "Florence Boulard",
+      "lab": "Humanities and Education",
+      "degrees": [
+        "Master’s",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Pacific studies",
+        "International education"
+      ],
+      "description": "Boulard works on language and culture, Francophone communities, the Pacific and how students learn about other countries.",
+      "source": "https://portfolio.jcu.edu.au/researchers/florence.boulard",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "College directory",
+          "url": "https://www.jcu.edu.au/college-of-arts-society-and-education/About-CASE/humanities-arts-and-social-sciences"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "florence.boulard@jcu.edu.au",
+      "fundingNote": "No funded intake is specified in the invitation.",
+      "contact": "Email a research proposal in one of her listed areas, including language teaching, Francophone studies or Pacific studies."
+    },
+    {
+      "id": "faculty-park-robert",
+      "university": "University of Sydney",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Robert Park",
+      "lab": "School of Life and Environmental Sciences",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Agriculture",
+        "Life sciences"
+      ],
+      "tags": [
+        "Plant breeding",
+        "Oat genetics"
+      ],
+      "description": "Investigate inherited resistance to crown rust in mature oat plants as part of an Australian Research Council Linkage project.",
+      "source": "https://www.sydney.edu.au/scholarships/d/research-scholarship-science.html",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Project 3 (PDF)",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=3"
+        },
+        {
+          "label": "University research group",
+          "url": "https://www.sydney.edu.au/science/schools/school-of-life-and-environmental-sciences/research/cereal-rust-research.html"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Program first",
+      "fundingNote": "The stipend applies to the listed project. Supervision of other topics is unconfirmed.",
+      "contact": "Select project 3 on the Faculty of Science scholarship form SC6023. The project list names Park as supervisor. The school lists him as emeritus."
+    },
+    {
+      "id": "faculty-dar-nimrod",
+      "university": "University of Sydney",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Ilan Dar Nimrod",
+      "lab": "School of Psychology",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Social psychology",
+        "Group attitudes"
+      ],
+      "description": "Dar Nimrod studies how beliefs about group differences influence prejudice and mental health stigma.",
+      "source": "https://www.sydney.edu.au/scholarships/d/research-scholarship-science.html",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Project 4 (PDF)",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=3"
+        },
+        {
+          "label": "Project 5 (PDF)",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/science/research-scholarship-science-projects-dec-2026.pdf#page=5"
+        },
+        {
+          "label": "Psychology research group",
+          "url": "https://www.sydney.edu.au/science/schools/school-of-psychology/research/social-cognition-individual-differences.html"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Program first",
+      "contact": "Use the Faculty of Science scholarship form SC6023. Choose project 4 for mental health stigma or project 5 for racial prejudice. Full-time PhD admission or enrolment is required for an award."
+    },
+    {
+      "id": "faculty-cao-longbing",
+      "university": "Macquarie University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Longbing Cao",
+      "lab": "AI Lab, Frontier AI Research Centre",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Computer science",
+        "Mathematics"
+      ],
+      "tags": [
+        "Decentralised learning",
+        "Statistical modelling"
+      ],
+      "description": "Develop machine learning methods for decentralised systems where each participant observes data with a different distribution.",
+      "source": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/variational-decentralised-learning",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Direct PhD entry",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+        },
+        {
+          "label": "Research degree application",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "longbing.cao@mq.edu.au",
+      "fundingNote": "The scholarship requires demonstrated research outputs and strong mathematical preparation.",
+      "contact": "Send selected publications, a CV and evidence of your research preparation and achievements before applying."
+    },
+    {
+      "id": "faculty-wang-yuan",
+      "university": "Macquarie University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Yuan Wang",
+      "lab": "School of Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Physical sciences"
+      ],
+      "tags": [
+        "Additive manufacturing",
+        "Zinc materials"
+      ],
+      "description": "Investigate how 3D printing changes the mechanical and electrochemical properties of zinc for biomedical and sustainable engineering.",
+      "source": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/arc-discovery-project-phd-scholarship",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Direct PhD entry",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+        },
+        {
+          "label": "Research degree application",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "yuan.wang@mq.edu.au",
+      "fundingNote": "The linked zinc scholarship favours domestic candidates and also accepts international applications.",
+      "contact": "Send a CV and academic transcripts before the scholarship application. Wang welcomes inquiries at any time."
+    },
+    {
+      "id": "faculty-hanly",
+      "university": "Macquarie University",
+      "country": "Australia",
+      "city": "Sydney, NSW",
+      "professor": "Stephen Hanly",
+      "lab": "School of Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Mathematics"
+      ],
+      "tags": [
+        "Electric vehicles",
+        "Grid optimisation"
+      ],
+      "description": "Hanly studies how to coordinate electric vehicle charging and transport with electricity networks under uncertain demand.",
+      "source": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/optimised-g2v-and-v2g-charging-of-electric-vehicles",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Domestic project",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/co-optimisation-of-electricity-and-transport-networks"
+        },
+        {
+          "label": "Direct PhD entry",
+          "url": "https://www.mq.edu.au/research/phd-and-research-degrees/explore-research-degrees/doctor-of-philosophy"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "stephen.hanly@mq.edu.au",
+      "fundingNote": "The charging control project is international. The mobility and network design project is domestic.",
+      "contact": "For either EV scholarship, send a CV, all university transcripts, a one-page maximum statement of research interests and two academic referee contacts before applying."
+    },
+    {
+      "id": "faculty-guillette",
+      "university": "University of Alberta",
+      "country": "Canada",
+      "city": "Edmonton, AB",
+      "professor": "Lauren Guillette",
+      "lab": "Animal Cognition Research Group",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences",
+        "Social sciences"
+      ],
+      "tags": [
+        "Animal cognition",
+        "Learning"
+      ],
+      "description": "The group studies how animals learn from others, make decisions and build nests.",
+      "source": "https://sites.psych.ualberta.ca/animal-cognition-ualberta/wordpress/?page_id=593",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/dr-lauren-guillette_the-animal-cognition-research-group-at-the-activity-7496312000667426816-v6tY"
+        },
+        {
+          "label": "Faculty directory",
+          "url": "https://apps.ualberta.ca/directory/person/guillett"
+        },
+        {
+          "label": "Psychology deadlines",
+          "url": "https://www.ualberta.ca/en/psychology/graduate-studies/application-information/index.html"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Past recruitment",
+      "past": "The funded fall 2027 call accepted Canadian and international MSc and PhD applicants. The Psychology deadline has passed.",
+      "contact": "Check the lab for the next graduate call. The application email instructions refer to the closed intake."
+    },
+    {
+      "id": "faculty-kollmeyer",
+      "university": "McMaster University",
+      "country": "Canada",
+      "city": "Hamilton, ON",
+      "professor": "Phil Kollmeyer",
+      "lab": "Electrical and Computer Engineering",
+      "degrees": [
+        "MASc",
+        "PhD"
+      ],
+      "fields": [
+        "Engineering"
+      ],
+      "tags": [
+        "Battery storage",
+        "Electric vehicles"
+      ],
+      "description": "Kollmeyer studies batteries for electric transport and electricity grids.",
+      "source": "https://www.linkedin.com/posts/phil-kollmeyer-6a313711_fill-research-assistant-phdmasters-student-activity-7483371115390595072-F0xX",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.eng.mcmaster.ca/ece/faculty/dr-phil-kollmeyer/"
+        },
+        {
+          "label": "Battery research group",
+          "url": "https://battery.mcmaster.ca/contact-us/"
+        },
+        {
+          "label": "Graduate degrees and dates",
+          "url": "https://gs.mcmaster.ca/program/electrical-and-computer-engineering/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Program first",
+      "past": "Kollmeyer advertised funded doctoral and master’s places with starts as early as 2026–27.",
+      "fundingNote": "Current availability and funding for a later intake are unconfirmed.",
+      "contact": "Check whether the research assistant interest form linked in the original post is accepting responses. Use that form first. Typical September entry deadlines are February 28 for international applicants and July 31 for Canadians and permanent residents."
+    },
+    {
+      "id": "faculty-fattahi",
+      "university": "University of Ottawa",
+      "country": "Canada",
+      "city": "Ottawa, ON",
+      "professor": "Javad Fattahi",
+      "lab": "GridVue Lab",
+      "degrees": [
+        "Master’s",
+        "PhD"
+      ],
+      "fields": [
+        "Engineering"
+      ],
+      "tags": [
+        "Power converters",
+        "Semiconductor devices"
+      ],
+      "description": "The lab studies hardware, modelling and switching behaviour of medium-voltage semiconductor converters for electricity distribution.",
+      "source": "https://www.linkedin.com/posts/javad-fattahi-09948058_i-am-recruiting-msc-and-phd-students-to-join-activity-7439139316875898880-afui",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory/javad-fattahi"
+        },
+        {
+          "label": "Research master’s program",
+          "url": "https://catalogue.uottawa.ca/en/graduate/master-applied-science-electrical-computer-engineering/"
+        },
+        {
+          "label": "Graduate programs",
+          "url": "https://www.uottawa.ca/faculty-engineering/graduate-studies/programs/electrical-computer-engineering"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "javad.fattahi@uottawa.ca",
+      "fundingNote": "The invitation gives no intake date or funding terms. Check capacity first.",
+      "contact": "Email or send a direct message with your CV, transcripts and a short account of converter hardware, switching devices, control or experimental work. Confirm the degree route. Ottawa lists its research master’s as an MASc."
+    },
+    {
+      "id": "faculty-knox",
+      "university": "McGill University",
+      "country": "Canada",
+      "city": "Montréal, QC",
+      "professor": "Sara Knox",
+      "lab": "EcoFlux Lab, Geography",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Physical sciences"
+      ],
+      "tags": [
+        "Greenhouse gas fluxes",
+        "Remote sensing"
+      ],
+      "description": "Knox studies how water, carbon and greenhouse gases move between ecosystems and the atmosphere using field measurements and remote sensing.",
+      "source": "https://ecoflux-lab.github.io/Join.html",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.mcgill.ca/geography/sara-knox"
+        },
+        {
+          "label": "Department invitation",
+          "url": "https://www.mcgill.ca/geography/graduate/recruitment"
+        },
+        {
+          "label": "Geography MSc",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-msc"
+        },
+        {
+          "label": "Geography PhD requirements",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-phd"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "sara.knox@mcgill.ca",
+      "fundingNote": "McGill fellowships and teaching assistantships may be available. The lab encourages external funding applications.",
+      "contact": "Email Knox about current projects well before January 15 and check external scholarship dates separately."
+    },
+    {
+      "id": "faculty-forest",
+      "university": "McGill University",
+      "country": "Canada",
+      "city": "Montréal, QC",
+      "professor": "Benjamin Forest",
+      "lab": "Department of Geography",
+      "degrees": [
+        "MA",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Electoral geography",
+        "Political representation"
+      ],
+      "description": "Forest studies elections, political representation and how societies remember and debate identity.",
+      "source": "https://www.benjaminforest.info/gradsup.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Department invitation",
+          "url": "https://www.mcgill.ca/geography/graduate/recruitment"
+        },
+        {
+          "label": "Faculty profile",
+          "url": "https://www.mcgill.ca/geography/benjamin-forest"
+        },
+        {
+          "label": "Geography MA requirements",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-ma"
+        },
+        {
+          "label": "Geography PhD requirements",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-phd"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "benjamin.forest@mcgill.ca",
+      "past": "A 2019 call on race and political representation depended on a grant decision.",
+      "fundingNote": "Ask which research grants are available. Forest advises applicants to explore external fellowships.",
+      "contact": "Email early with a CV, GPAs or unofficial transcripts and a paragraph on the proposed research (up to a page for PhD applicants). A writing sample may follow. Use the current January 15 program deadline. The personal page shows an older date."
+    },
+    {
+      "id": "faculty-breau",
+      "university": "McGill University",
+      "country": "Canada",
+      "city": "Montréal, QC",
+      "professor": "Sébastien Breau",
+      "lab": "Department of Geography",
+      "degrees": [
+        "MA",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Economic geography",
+        "Labour markets"
+      ],
+      "description": "Breau studies regional development, geographic patterns of inequality and how automation and AI change labour markets.",
+      "source": "https://www.mcgill.ca/geography/graduate/recruitment",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.mcgill.ca/geography/sebastien-breau"
+        },
+        {
+          "label": "Geography MA requirements",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-ma"
+        },
+        {
+          "label": "Geography PhD requirements",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-phd"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "sebastien.breau@mcgill.ca",
+      "fundingNote": "The department invitation does not promise an award.",
+      "contact": "Email about a thesis topic and ask about graduate study and possible funding before the January 15 Geography deadline."
+    },
+    {
+      "id": "faculty-zelenski",
+      "university": "Carleton University",
+      "country": "Canada",
+      "city": "Ottawa, ON",
+      "professor": "John Zelenski",
+      "lab": "Carleton University Happiness Laboratory",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Environmental psychology",
+        "Well-being"
+      ],
+      "description": "Zelenski studies how people connect with nature and how that connection affects happiness and environmentally responsible behaviour.",
+      "source": "https://carleton.ca/happinesslab/interested-in-joining-us/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://carleton.ca/psychology/people/john-m-zelenski/"
+        },
+        {
+          "label": "Psychology PhD",
+          "url": "https://graduate.carleton.ca/program/psychology-doctoral-programs/"
+        },
+        {
+          "label": "Joint project with Vivian Nguyen",
+          "url": "https://socialecology.ca/phd-opportunity-trees-biodiversity-and-human-well-being-in-a-changing-world/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "JohnZelenski@cunet.carleton.ca",
+      "fundingNote": "The general lab invitation does not promise funding. The joint project lists a shortfall for international students.",
+      "contact": "Specific questions are welcome. Skip general emails announcing your intent to apply. Apply through Psychology for fall 2027. Direct inquiries about the joint tree project to Vivian Nguyen as instructed on the project page."
+    },
+    {
+      "id": "faculty-nguyen-vivian",
+      "university": "Carleton University",
+      "country": "Canada",
+      "city": "Ottawa, ON",
+      "professor": "Vivian Nguyen",
+      "lab": "Social Ecology Lab",
+      "degrees": [
+        "PhD",
+        "MSc",
+        "MA"
+      ],
+      "fields": [
+        "Environment",
+        "Social sciences"
+      ],
+      "tags": [
+        "Fisheries management",
+        "Conflict resolution"
+      ],
+      "description": "Nguyen studies the human side of conservation, from conflict over urban fishing to how people experience biodiversity and tree planting.",
+      "source": "https://socialecology.ca/contact/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Fisheries project",
+          "url": "https://socialecology.ca/phd-or-msc-ma-opportunity-understanding-and-resolving-conflict-in-urban-recreational-fisheries/"
+        },
+        {
+          "label": "Tree planting project",
+          "url": "https://socialecology.ca/phd-opportunity-trees-biodiversity-and-human-well-being-in-a-changing-world/"
+        },
+        {
+          "label": "Faculty profile",
+          "url": "https://carleton.ca/biology/people/https-viviannguyen18-wixsite-com-serac/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "vivian.nguyen@carleton.ca",
+      "fundingNote": "PhD funding falls short of international costs. Nguyen will also consider MSc or MA candidates with a relevant BSc for the fisheries project. Master’s funding is unconfirmed.",
+      "contact": "Identify the project and send a cover letter, CV, transcripts and contacts for two or three referees. The tree project requests academic referees. Confirm the program before applying."
+    },
+    {
+      "id": "faculty-chmura",
+      "university": "McGill University",
+      "country": "Canada",
+      "city": "Montréal, QC",
+      "professor": "Gail Chmura",
+      "lab": "Geography, Chmura Lab",
+      "degrees": [
+        "MSc"
+      ],
+      "fields": [
+        "Environment",
+        "Life sciences"
+      ],
+      "tags": [
+        "Salt marshes",
+        "Soil carbon"
+      ],
+      "description": "Measure how removing invasive reeds affects decomposition, soil carbon and greenhouse gas emissions in eastern Canadian salt marshes.",
+      "source": "https://www.mcgill.ca/geography/graduate/recruitment",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.mcgill.ca/geography/chmura"
+        },
+        {
+          "label": "Geography MSc admissions",
+          "url": "https://www.mcgill.ca/gradapplicants/program/geography-msc"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "gail.chmura@mcgill.ca",
+      "fundingNote": "Only Canadian citizens and permanent residents qualify for the linked project funding.",
+      "contact": "For the salt marsh MSc, email an unofficial transcript and résumé for screening before applying to Geography."
+    },
+    {
+      "id": "faculty-shu",
+      "university": "Kansas State University",
+      "country": "USA",
+      "city": "Manhattan, KS",
+      "professor": "Song Shu",
+      "lab": "School of Earth and Environment",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Physical sciences"
+      ],
+      "tags": [
+        "Surface water",
+        "Remote sensing"
+      ],
+      "description": "Shu uses satellites, drones and spatial data to track lakes, rivers and changes in water storage.",
+      "source": "https://www.linkedin.com/posts/song-shu-35bab881_phd-hydrology-remotesensing-activity-7500404516966617088-CHON",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.k-state.edu/earth-environment/about/people/faculty/shu.html"
+        },
+        {
+          "label": "Graduate admissions",
+          "url": "https://www.k-state.edu/earth-environment/academics/geography-graduate-faq.html"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Past recruitment",
+      "past": "The fall 2027 hydrology call offered merit-based RA or TA support. Its initial materials deadline has passed.",
+      "contact": "Check the faculty page for a new call. The later graduate school deadline did not extend the initial screening window."
+    },
+    {
+      "id": "faculty-siegel",
+      "university": "University of Colorado Boulder",
+      "country": "USA",
+      "city": "Boulder, CO",
+      "professor": "Katherine Siegel",
+      "lab": "FoWL Lab, Geography",
+      "degrees": [
+        "MA",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Conservation science",
+        "Climate adaptation"
+      ],
+      "description": "The group studies conservation across social and ecological systems, including how to adapt to climate change while addressing inequity.",
+      "source": "https://www.colorado.edu/lab/fowllab/opportunities",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Geography profile",
+          "url": "https://www.colorado.edu/geography/katherine-siegel"
+        },
+        {
+          "label": "Graduate admissions FAQ",
+          "url": "https://www.colorado.edu/geography/grad-program/graduate-curriculum/graduate-faqs"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Program first",
+      "past": "The department deadline for the advertised fall 2027 intake has passed.",
+      "fundingNote": "Eligible applicants are encouraged to seek external fellowships.",
+      "contact": "Use the lab’s interest form for the next available cycle. Siegel does not respond to direct email inquiries about supervision. Email is reserved for technical problems with the form."
+    },
+    {
+      "id": "faculty-biehler",
+      "university": "University of Maryland, Baltimore County",
+      "country": "USA",
+      "city": "Baltimore, MD",
+      "professor": "Dawn Biehler",
+      "lab": "Geography and Environmental Systems",
+      "degrees": [
+        "MS",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Environmental justice",
+        "Political ecology"
+      ],
+      "description": "Biehler uses qualitative and mixed methods to study urban and feminist political ecology, health justice and environmental history.",
+      "source": "https://ges.umbc.edu/dawn-biehler/",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Thesis MS and PhD admission",
+          "url": "https://ges.umbc.edu/home/graduate-programs/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "dbiehler@umbc.edu",
+      "fundingNote": "The invitation does not specify funding for a new student.",
+      "contact": "Email about your proposed research and methods. Contact a potential adviser before applying and name them in your personal statement. For fall entry, international materials are due December 31 and the department deadline is February 1."
+    },
+    {
+      "id": "faculty-muniandi",
+      "university": "University of Idaho",
+      "country": "USA",
+      "city": "Moscow, ID",
+      "professor": "Balakumar Muniandi",
+      "lab": "iNEXT Lab, Electrical and Computer Engineering",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Computer science"
+      ],
+      "tags": [
+        "Mixed-signal circuits",
+        "Edge AI"
+      ],
+      "description": "Design integrated circuits for biosensors or develop chips for running AI models on edge devices.",
+      "source": "https://www.linkedin.com/posts/balakumar-muniandi-ph-d-63683b15_phd-positions-available-spring-2027-fall-activity-7498884399959027713--0ne",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.uidaho.edu/people/bmuniandi"
+        },
+        {
+          "label": "Electrical Engineering PhD",
+          "url": "https://www.uidaho.edu/academics/degree-finder/electrical-engr-phd"
+        },
+        {
+          "label": "Application and funding dates",
+          "url": "https://www.uidaho.edu/graduate-studies/admissions/application-and-deadlines"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "bmuniandi@uidaho.edu",
+      "fundingNote": "The RA or TA and tuition support depend on selection.",
+      "past": "The same post included a spring 2027 intake. Its standard submission dates have passed.",
+      "contact": "Use the subject “LastName – PhD Application – Spring/Fall 2027”. Send a CV, transcripts, research interests and relevant projects or publications for the fall intake."
+    },
+    {
+      "id": "faculty-clem",
+      "university": "Illinois State University",
+      "country": "USA",
+      "city": "Normal, IL",
+      "professor": "Scott Clem",
+      "lab": "Clem Lab, School of Biological Sciences",
+      "degrees": [
+        "MS",
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences",
+        "Agriculture"
+      ],
+      "tags": [
+        "Pollinators",
+        "Insect ecology"
+      ],
+      "description": "Study how flies pollinate specialty crops in Illinois using field observations and molecular methods. The project involves growers and extension staff.",
+      "source": "https://c-scott-clem-entomology.me/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://biology.illinoisstate.edu/faculty-staff/profile/?ulid=csclem2"
+        },
+        {
+          "label": "Project application",
+          "url": "https://environment.uw.edu/opportunities/graduate-position-fly-pollinator-ecology/"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "csclem2@ilstu.edu",
+      "fundingNote": "The project seeks one graduate student. RA and TA terms differ by degree.",
+      "contact": "Use the university address for general lab inquiries. For the fly project, use its separate inbox. Email clemlabapplications@gmail.com a CV, about one page on research experience, interests, career goals and project fit, and contacts for three professional references."
+    },
+    {
+      "id": "faculty-crouch",
+      "university": "University of Minnesota",
+      "country": "USA",
+      "city": "Saint Paul, MN",
+      "professor": "Connor Crouch",
+      "lab": "Forest Resources, Natural Resources Science and Management",
+      "degrees": [
+        "MS"
+      ],
+      "fields": [
+        "Environment",
+        "Agriculture",
+        "Life sciences"
+      ],
+      "tags": [
+        "Forest regeneration",
+        "Remote sensing"
+      ],
+      "description": "Compare aerial seeding and harvest patterns in lowland conifer forests using Minnesota inventory records, new field surveys and remote sensing.",
+      "source": "https://nrsm.umn.edu/sites/nrsm.umn.edu/files/2026-12/MS%20Assistantship%20Fall%202027_UMN%20lowland%20conifer%20regeneration.pdf",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "NRSM opportunities",
+          "url": "https://nrsm.umn.edu/prospective-students/opportunities"
+        },
+        {
+          "label": "Faculty profile",
+          "url": "https://forestry.umn.edu/people/connor-crouch"
+        },
+        {
+          "label": "Graduate admission",
+          "url": "https://nrsm.umn.edu/prospective-students/admission-requirements"
+        }
+      ],
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "method": "Email welcome",
+      "email": "crouchc@umn.edu",
+      "fundingNote": "The two-year assistantship applies to the conifer project.",
+      "contact": "For the linked MS assistantship, email the project application. Send one PDF with a cover letter of up to one page on fit and career goals, a CV or résumé, unofficial transcripts and phone numbers and emails for three professional references."
+    },
     {
       "id": "faculty-ohler",
       "professor": "Adrienne Ohler",
@@ -2558,6 +4551,14 @@
         {
           "label": "Cell and Systems Biology graduate program",
           "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/"
+        },
+        {
+          "label": "Admission and deadlines",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/admissions/"
+        },
+        {
+          "label": "Stipend and teaching requirements",
+          "url": "https://csb.utoronto.ca/graduate-studies/prospective-students/financial-support-scholarships/"
         }
       ],
       "added": "2026-12-21",
@@ -2812,7 +4813,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "email": "mahyarfazlyab@jhu.edu",
       "past": "The Fall 2027 ECE PhD deadline was December 15, 2026. The later February date applies to the master’s program. Ask about a future cycle."
     },
@@ -2888,7 +4889,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "email": "yujin.huang@adelaide.edu.au"
     },
     {
@@ -2922,7 +4923,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "email": "chaozheh@buffalo.edu"
     },
     {
@@ -2956,7 +4957,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-21",
       "email": "carlosrossa@cunet.carleton.ca",
       "fundingNote": "The lab limits MASc recruitment to Canadian citizens and permanent residents. International applicants can inquire about PhD study. Check funding for the specific project."
     },
