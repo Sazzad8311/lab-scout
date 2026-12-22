@@ -1,6 +1,387 @@
 {
-  "lastSearch": "2026-12-21",
+  "lastSearch": "2026-12-22",
   "openings": [
+    {
+      "id": "fsu-zhang-edgeai-27",
+      "title": "Edge AI, wireless networking and AI for health",
+      "university": "Florida State University",
+      "country": "USA",
+      "city": "Tallahassee, FL",
+      "timezone": "America/New_York",
+      "professor": "Xiaonan Zhang",
+      "lab": "Xiaonan Zhang's Lab, Department of Computer Science",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Computer science",
+        "Engineering",
+        "Health sciences"
+      ],
+      "tags": [
+        "Edge AI",
+        "Wireless networking"
+      ],
+      "start": "Fall 2027",
+      "description": "Develop distributed AI systems for edge devices, reliable reinforcement learning or LLM-based behavioral-health agents.",
+      "fundingType": "Assistantship",
+      "researchAssistantship": true,
+      "amount": "",
+      "funding": "Zhang states that research assistantship positions are available in the group. The lab page does not give a stipend, tuition or duration. FSU Computer Science says new support may be a 20-hour TA, RA or fellowship, subject to funding and continued progress.",
+      "international": "International welcome",
+      "eligibility": "Applicants should have a strong background in computer science, computer engineering, electrical engineering or a related area, solid programming, and experience in machine learning, systems or networking. Research experience and publications are preferred.",
+      "apply": "Email xzhang14@fsu.edu with a CV, academic transcripts and a short description of research interests. Submit the separate FSU Computer Science PhD application by the assistantship and international deadline.",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "label": "Assistantship consideration and international applications",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://www.cs.fsu.edu/~xzhang/join.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Graduate application deadlines",
+          "url": "https://www.cs.fsu.edu/admissions/graduate-admissions/fsu-computer-science-department-graduate-study-application-information/"
+        },
+        {
+          "label": "Department funding policy",
+          "url": "https://www.cs.fsu.edu/admissions/funding-policy-and-statistics/"
+        },
+        {
+          "label": "Lab home page",
+          "url": "https://www.cs.fsu.edu/~xzhang/"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gmu-moore-flower-27",
+      "title": "Human–AI collaboration for learning and educational technology",
+      "university": "George Mason University",
+      "country": "USA",
+      "city": "Fairfax, VA",
+      "timezone": "America/New_York",
+      "professor": "Steven James Moore",
+      "lab": "FLOWER Lab, Information Sciences and Technology",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Computer science",
+        "Social sciences"
+      ],
+      "tags": [
+        "Human-computer interaction",
+        "Learning science"
+      ],
+      "start": "Fall 2027",
+      "description": "Build and study AI-assisted educational tools, learner-generated content, assessment-quality methods and augmented-reality learning systems.",
+      "fundingType": "Assistantship",
+      "researchAssistantship": true,
+      "amount": "",
+      "funding": "Moore describes one fully funded PhD place. Admitted students are supported through a graduate research or teaching assistantship with a stipend and tuition under department policy. No amount or duration is posted.",
+      "international": "Unspecified",
+      "eligibility": "Applicants need a strong interest in learning science or educational technology. Relevant backgrounds include CS, HCI and psychology. Programming, data work, machine learning or LLM experience, writing and experimental-design skills are valued.",
+      "apply": "Email Moore with subject “Prospective PhD Student – Fall 2027”. Include a CV with project links, a short explanation of research goals and fit, and a representative educational project, paper or thesis when available. Apply separately to Information Technology – Information Sciences and Technology – PhD.",
+      "dates": [],
+      "untilFilled": false,
+      "source": "https://stevenjamesmoore.com/prospective.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "FLOWER Lab",
+          "url": "https://flower-lab.org/"
+        },
+        {
+          "label": "Information Technology PhD",
+          "url": "https://ist.gmu.edu/academics/graduate-programs/phd-information-technology"
+        },
+        {
+          "label": "Program requirements",
+          "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/information-technology-phd/"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "unb-pureswaran-wong-pests-msc-27",
+      "title": "Early detection of forest pests (MSc)",
+      "university": "University of New Brunswick",
+      "country": "Canada",
+      "city": "Fredericton, NB",
+      "timezone": "America/Moncton",
+      "professor": "Deepa Pureswaran",
+      "lab": "Global Change and Forest Insects Research Group, co-supervised with Christopher Wong",
+      "degrees": [
+        "MSc"
+      ],
+      "fields": [
+        "Environment",
+        "Life sciences",
+        "Agriculture"
+      ],
+      "tags": [
+        "Forest pests",
+        "Remote sensing"
+      ],
+      "start": "January, June or September 2027",
+      "description": "Detect tree stress caused by environmental and biological factors before forests become more susceptible to pest insects.",
+      "fundingType": "Funded",
+      "researchAssistantship": true,
+      "amount": "Minimum C$25,000/yr",
+      "funding": "The project announcement promises at least C$25,000 per year for the two-year MSc from a combination of scholarships, research assistantships and teaching assistantships. It does not itemize tuition or fees.",
+      "international": "Unspecified",
+      "eligibility": "MSc applicants need a relevant BSc in biology or forestry, interests in plant science, ecology, entomology, forestry or remote sensing, and quantitative skills using R or Python. Scientific writing, presentations and teamwork are assessed relative to career stage.",
+      "apply": "Email a CV, a 250–500 word statement of interest and the names of two referees to deepa.pureswaran@nrcan-rncan.ca and/or chris.wong@unb.ca. Secure a supervisor before submitting the separate UNB application.",
+      "dates": [],
+      "untilFilled": true,
+      "source": "https://www.linkedin.com/posts/iufro_graduate-studies-opportunity-in-ecophysiology-activity-7498290773738655744-N3_c",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Full project announcement (PDF)",
+          "url": "https://www.iufro.org/media/user-content/submissions/Deepa.pureswaran%40nrcan-rncan.gc.ca/2027-CFS-UNB-Grad-studies-opportunity_Tree-ecophysiology-and-pest-detection-project.pdf"
+        },
+        {
+          "label": "IUFRO announcement",
+          "url": "https://www.iufro.org/position-announcement/graduate-studies-opportunity"
+        },
+        {
+          "label": "UNB program and funding",
+          "url": "https://www.unb.ca/gradstudies/programs/forestry-environmental-management.html"
+        },
+        {
+          "label": "Christopher Wong profile",
+          "url": "https://www.unb.ca/faculty-staff/directory/forestry-and-environmental-management/wong-christopher.html"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "unb-pureswaran-wong-pests-phd-27",
+      "title": "Early detection of forest pests (PhD)",
+      "university": "University of New Brunswick",
+      "country": "Canada",
+      "city": "Fredericton, NB",
+      "timezone": "America/Moncton",
+      "professor": "Deepa Pureswaran",
+      "lab": "Global Change and Forest Insects Research Group, co-supervised with Christopher Wong",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Life sciences",
+        "Agriculture"
+      ],
+      "tags": [
+        "Forest pests",
+        "Ecophysiology"
+      ],
+      "start": "January, June or September 2027",
+      "description": "Combine field and laboratory work, remote sensing, genomics and ecological modelling to identify tree stress and forest-pest risk.",
+      "fundingType": "Funded",
+      "researchAssistantship": true,
+      "amount": "Minimum C$30,000/yr",
+      "funding": "The four-year PhD announcement promises at least C$30,000 per year from a combination of scholarships, research assistantships and teaching assistantships. It does not itemize tuition or fees.",
+      "international": "Unspecified",
+      "eligibility": "PhD applicants need qualifications appropriate to doctoral admission, normally a relevant MSc in biology or forestry, quantitative ability using R or Python, and interests spanning plant science, ecology, entomology, forestry or remote sensing. Publications and presentations are considered relative to career stage.",
+      "apply": "Email a CV, a 250–500 word statement of interest and the names of two referees to deepa.pureswaran@nrcan-rncan.gc.ca and/or chris.wong@unb.ca. Secure a supervisor before submitting the separate UNB application.",
+      "dates": [],
+      "untilFilled": true,
+      "source": "https://www.linkedin.com/posts/iufro_graduate-studies-opportunity-in-ecophysiology-activity-7498290773738655744-N3_c",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Full project announcement (PDF)",
+          "url": "https://www.iufro.org/media/user-content/submissions/Deepa.pureswaran%40nrcan-rncan.gc.ca/2027-CFS-UNB-Grad-studies-opportunity_Tree-ecophysiology-and-pest-detection-project.pdf"
+        },
+        {
+          "label": "IUFRO announcement",
+          "url": "https://www.iufro.org/position-announcement/graduate-studies-opportunity"
+        },
+        {
+          "label": "UNB program and funding",
+          "url": "https://www.unb.ca/gradstudies/programs/forestry-environmental-management.html"
+        },
+        {
+          "label": "Deepa Pureswaran profile",
+          "url": "https://www.unb.ca/faculty-staff/directory/science-fr-bio/pureswaran-deepa.html"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "utas-rumsby-serious-fun-27",
+      "title": "Games for democratic carbon-removal decisions",
+      "university": "University of Tasmania",
+      "country": "Australia",
+      "city": "Hobart, TAS",
+      "professor": "Chloe Rumsby",
+      "lab": "Geography, Planning and Spatial Sciences",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Climate governance",
+        "Participatory design"
+      ],
+      "start": "Confirm with faculty",
+      "description": "Design and test tabletop games that support public deliberation about carbon-removal technologies and climate futures.",
+      "fundingType": "Scholarship",
+      "researchAssistantship": false,
+      "amount": "A$34,315/yr",
+      "funding": "The scholarship pays A$34,315 per year for 3.5 years and up to A$2,000 relocation support. Domestic tuition is offset for up to four years. International applicants may compete for a tuition-fee offset, so tuition is not guaranteed for them.",
+      "international": "International welcome",
+      "eligibility": "Applicants need first-class honours, a master’s or equivalent in geography, sociology or an allied field, plus a first-authored Q1 journal publication. The full-time project is based on campus in Hobart and values stakeholder engagement, social research and science communication.",
+      "apply": "Contact Chloe Rumsby through the linked university profile, then submit the University of Tasmania application with the exact project title, signed supervisory-support form, CV with two referees and a project research proposal.",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "label": "Project and scholarship application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://www.utas.edu.au/research/degrees/available-projects?id=12035",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Supervisor profile",
+          "url": "https://discover.utas.edu.au/Chloe.Rumsby"
+        },
+        {
+          "label": "Research degree application",
+          "url": "https://www.utas.edu.au/research/degrees/apply-now"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "uow-marks-trustworthy-rna-27",
+      "title": "Socially engaged and trustworthy RNA research",
+      "university": "University of Wollongong",
+      "country": "Australia",
+      "city": "Wollongong, NSW",
+      "professor": "Nicola Marks",
+      "lab": "Australian Centre for Health Engagement, Evidence and Values",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences",
+        "Health sciences"
+      ],
+      "tags": [
+        "Bioethics",
+        "Public engagement"
+      ],
+      "start": "Confirm with faculty",
+      "description": "Co-design a framework with researchers, policymakers and communities for public trust and responsible engagement around RNA technologies.",
+      "fundingType": "Scholarship",
+      "researchAssistantship": false,
+      "amount": "A$38,420/yr",
+      "funding": "The 2027 UOW base-rate scholarship pays A$38,420 per year for 3.5 years and is indexed annually. A further A$6,000 in career-development and research funds follows successful completion of the first-year review. Tuition and health cover are not promised on the project page.",
+      "international": "Unspecified",
+      "eligibility": "Suitable backgrounds include social science, science and technology studies, philosophy, bioethics, health law, public health, health policy and public engagement. Australian or New Zealand citizens and permanent residents are preferred, but outstanding international applicants will be considered.",
+      "apply": "Email nicola_marks@uow.edu.au with subject “Expression of Interest – Trustworthy RNA Research PhD”. Attach a one-page cover letter, CV of up to three pages, transcripts, a writing sample and details for two academic referees.",
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "label": "Expression of interest",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://www.uow.edu.au/research/graduate-research/scholarships/items/co-constructing-socially-engaged-and-trustworthy-rna-research.php",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Scholarships directory",
+          "url": "https://www.uow.edu.au/research/graduate-research/scholarships/"
+        },
+        {
+          "label": "ACHEEV",
+          "url": "https://www.uow.edu.au/the-arts-social-sciences-humanities/research/acheev/"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ohio-castillo-cora-27",
+      "title": "Cellular resilience and aging",
+      "university": "Ohio University",
+      "country": "USA",
+      "city": "Athens, OH",
+      "timezone": "America/New_York",
+      "professor": "Jorge Iván Castillo-Quan",
+      "lab": "Cellular & Organismal Resilience and Aging Laboratory",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences",
+        "Health sciences"
+      ],
+      "tags": [
+        "Aging biology",
+        "Cell metabolism"
+      ],
+      "start": "Fall 2027",
+      "description": "Study lipid metabolism, organelle function, redox biology and proteostasis in C. elegans to understand resilience during aging.",
+      "fundingType": "Conditional",
+      "researchAssistantship": false,
+      "amount": "",
+      "funding": "The Biological Sciences program considers complete January 8 applications for admission and funding, subject to ranking and available support. The recruitment post did not promise a particular appointment, stipend or tuition award.",
+      "international": "Unspecified",
+      "eligibility": "The call welcomed backgrounds in cell biology, molecular biology, genetics, biochemistry, physiology, neuroscience, microbiology and biotechnology. The program requires a 3.2 GPA in the most recent degree and higher English-language thresholds for international applicants.",
+      "apply": "The lab stopped accepting new expressions of interest on October 30, 2026 after receiving more than 250 inquiries. Do not email based on this historical call. Previously screened candidates could submit the formal Biological Sciences application by January 8.",
+      "dates": [
+        {
+          "date": "2026-10-30",
+          "label": "New expressions of interest",
+          "kind": "due"
+        },
+        {
+          "date": "2027-01-08",
+          "label": "Formal program application and funding consideration",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "closed": true,
+      "source": "https://www.linkedin.com/posts/castilloquan_phd-student-positions-activity-7503421998539309056-UplK",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Faculty profile and lab recruitment status",
+          "url": "https://www.ohio.edu/directory/jorge-castillo-quan"
+        },
+        {
+          "label": "Biological Sciences admission",
+          "url": "https://www.ohio.edu/cas/biology/graduate/admissions"
+        },
+        {
+          "label": "Program funding information",
+          "url": "https://www.ohio.edu/cas/biology/graduate/graduate-aid"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22"
+    },
     {
       "id": "umn-crouch-conifers-27",
       "university": "University of Minnesota",
@@ -38,7 +419,7 @@
         }
       ],
       "added": "2026-12-21",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "amount": "US$30,000/yr",
       "international": "Unspecified",
       "dates": [
@@ -98,7 +479,7 @@
         }
       ],
       "added": "2026-12-21",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "amount": "A$44,293/yr",
       "international": "Unspecified",
       "dates": [
@@ -1732,7 +2113,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "expires": "2027-01-31"
     },
     {
@@ -2116,7 +2497,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-21"
+      "checked": "2026-12-22"
     },
     {
       "id": "queens-iris-27",
@@ -2152,7 +2533,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "uw-pauli-27",
@@ -2275,7 +2656,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "ecu-care-27",
@@ -2315,7 +2696,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "uconn-cps-27",
@@ -2449,7 +2830,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "researchAssistantship": true
     },
     {
@@ -2492,7 +2873,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "ottawa-meadow-27",
@@ -2527,7 +2908,7 @@
       "sourceType": "Lab",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "ndsu-excl-27",
@@ -2567,7 +2948,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-22"
     },
     {
       "id": "tasmania-catalysis-27",
@@ -5038,7 +5419,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "email": "rachel.severson@umontana.edu",
       "past": "The lab lists Fall 2027. The December 1 application deadline has passed. The program considers later applications only if space remains."
     },
@@ -5076,7 +5457,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "email": "sadeghij@brandonu.ca"
     },
     {
@@ -5146,7 +5527,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "email": "doug.nowacek@duke.edu",
       "past": "The December 8 application date for the next Marine Science and Conservation PhD intake has passed. Check the next cycle before applying."
     },
@@ -5185,7 +5566,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "email": "ediller@mie.utoronto.ca"
     },
     {
@@ -5857,6 +6238,413 @@
       "email": "xingquan.wang@sydney.edu.au",
       "past": "Wang advertised multiple fully funded PhD places for 2027 in AI for civil engineering.",
       "fundingNote": "The current LinkedIn call says multiple PhD places are fully funded. Confirm the package and scholarship route."
+    },
+    {
+      "id": "faculty-xiaonan-zhang-fsu",
+      "university": "Florida State University",
+      "country": "USA",
+      "city": "Tallahassee, FL",
+      "professor": "Xiaonan Zhang",
+      "lab": "Xiaonan Zhang's Lab, Department of Computer Science",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Computer science",
+        "Engineering",
+        "Health sciences"
+      ],
+      "tags": [
+        "Edge AI",
+        "Wireless networking"
+      ],
+      "description": "Zhang develops distributed edge-AI systems, intelligent wireless networks, reliable reinforcement learning and LLM agents for behavioral health.",
+      "source": "https://www.cs.fsu.edu/~xzhang/join.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Lab home page",
+          "url": "https://www.cs.fsu.edu/~xzhang/"
+        },
+        {
+          "label": "Graduate admissions",
+          "url": "https://www.cs.fsu.edu/graduate-admissions/"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "xzhang14@fsu.edu",
+      "fundingNote": "The linked Fall 2027 PhD call advertises research assistantships. No amount or duration is posted.",
+      "contact": "Email a CV, academic transcripts and a short description of research interests. Submit the formal PhD application separately."
+    },
+    {
+      "id": "faculty-steven-james-moore",
+      "university": "George Mason University",
+      "country": "USA",
+      "city": "Fairfax, VA",
+      "professor": "Steven James Moore",
+      "lab": "FLOWER Lab, Information Sciences and Technology",
+      "degrees": [
+        "PhD",
+        "MS"
+      ],
+      "fields": [
+        "Computer science",
+        "Social sciences"
+      ],
+      "tags": [
+        "Learning science",
+        "Human-computer interaction"
+      ],
+      "description": "Moore studies human–AI collaboration, learning technologies, assessment quality and augmented-reality education.",
+      "source": "https://stevenjamesmoore.com/prospective.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "FLOWER Lab",
+          "url": "https://flower-lab.org/"
+        },
+        {
+          "label": "Information Technology PhD",
+          "url": "https://ist.gmu.edu/academics/graduate-programs/phd-information-technology"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Program first",
+      "fundingNote": "The Fall 2027 PhD call states that admitted students receive a GRA or GTA with stipend and tuition. MS research involvement is separate and does not promise funding.",
+      "contact": "Use the contact route on Moore’s prospective-student page with subject “Prospective PhD Student – Fall 2027”. Include a CV, research goals and fit, plus a representative project, paper or thesis when available. Submit the formal program application separately."
+    },
+    {
+      "id": "faculty-deepa-pureswaran-unb",
+      "university": "University of New Brunswick",
+      "country": "Canada",
+      "city": "Fredericton, NB",
+      "professor": "Deepa Pureswaran",
+      "lab": "Global Change and Forest Insects Research Group",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Life sciences",
+        "Agriculture"
+      ],
+      "tags": [
+        "Forest insects",
+        "Climate change"
+      ],
+      "description": "Pureswaran studies forest-insect population dynamics, biological invasions and climate effects on forest ecosystems.",
+      "source": "https://www.unb.ca/faculty-staff/directory/science-fr-bio/pureswaran-deepa.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Funded project announcement",
+          "url": "https://www.iufro.org/position-announcement/graduate-studies-opportunity"
+        },
+        {
+          "label": "Public LinkedIn post",
+          "url": "https://www.linkedin.com/posts/iufro_graduate-studies-opportunity-in-ecophysiology-activity-7498290773738655744-N3_c"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "deepa.pureswaran@nrcan-rncan.gc.ca",
+      "fundingNote": "The linked 2027 forest-pest project funds an MSc or PhD through scholarships and research or teaching assistantships.",
+      "contact": "For the forest-pest project, email a CV, a 250–500 word statement of interest and names of two referees. Other projects may be available, but funding must be confirmed."
+    },
+    {
+      "id": "faculty-christopher-wong-unb",
+      "university": "University of New Brunswick",
+      "country": "Canada",
+      "city": "Fredericton, NB",
+      "professor": "Christopher Wong",
+      "lab": "Forestry and Environmental Management",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Life sciences",
+        "Agriculture"
+      ],
+      "tags": [
+        "Remote sensing",
+        "Plant ecophysiology"
+      ],
+      "description": "Wong uses leaf-to-satellite remote sensing to study plant stress, ecosystem response, phenology and climate impacts.",
+      "source": "https://www.unb.ca/faculty-staff/directory/forestry-and-environmental-management/wong-christopher.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Funded project announcement",
+          "url": "https://www.iufro.org/position-announcement/graduate-studies-opportunity"
+        },
+        {
+          "label": "UNB program",
+          "url": "https://www.unb.ca/gradstudies/programs/forestry-environmental-management.html"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "chris.wong@unb.ca",
+      "fundingNote": "The linked 2027 forest-pest project funds an MSc or PhD. UNB requires applicants to secure research supervision before applying.",
+      "contact": "For the forest-pest project, email a CV, a 250–500 word statement of interest and names of two referees. Apply to UNB only after securing supervision."
+    },
+    {
+      "id": "faculty-chloe-rumsby",
+      "university": "University of Tasmania",
+      "country": "Australia",
+      "city": "Hobart, TAS",
+      "professor": "Chloe Rumsby",
+      "lab": "Geography, Planning and Spatial Sciences",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Climate governance",
+        "Participatory design"
+      ],
+      "description": "Rumsby supervises research using play, public deliberation and participatory design to examine climate governance and carbon removal.",
+      "source": "https://www.utas.edu.au/research/degrees/available-projects?id=12035",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Supervisor profile",
+          "url": "https://discover.utas.edu.au/Chloe.Rumsby"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Program first",
+      "fundingNote": "The linked PhD scholarship has a January 15, 2027 deadline. International tuition support is competitive.",
+      "contact": "Contact Rumsby through the university profile to discuss fit, then use the formal research-degree application with the exact project title and required supervisory-support form."
+    },
+    {
+      "id": "faculty-nicola-marks",
+      "university": "University of Wollongong",
+      "country": "Australia",
+      "city": "Wollongong, NSW",
+      "professor": "Nicola Marks",
+      "lab": "Australian Centre for Health Engagement, Evidence and Values",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences",
+        "Health sciences"
+      ],
+      "tags": [
+        "Bioethics",
+        "Public engagement"
+      ],
+      "description": "Marks studies ethical, legal and social questions around emerging science, public engagement and trust in health technologies.",
+      "source": "https://www.uow.edu.au/research/graduate-research/scholarships/items/co-constructing-socially-engaged-and-trustworthy-rna-research.php",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "ACHEEV",
+          "url": "https://www.uow.edu.au/the-arts-social-sciences-humanities/research/acheev/"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "nicola_marks@uow.edu.au",
+      "fundingNote": "The linked PhD scholarship pays the UOW 2027 base stipend for 3.5 years plus conditional research funds after the first-year review.",
+      "contact": "Email with subject “Expression of Interest – Trustworthy RNA Research PhD”. Attach the specified cover letter, CV, transcripts, writing sample and two academic referees."
+    },
+    {
+      "id": "faculty-jorge-castillo-quan",
+      "university": "Ohio University",
+      "country": "USA",
+      "city": "Athens, OH",
+      "professor": "Jorge Iván Castillo-Quan",
+      "lab": "Cellular & Organismal Resilience and Aging Laboratory",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences",
+        "Health sciences"
+      ],
+      "tags": [
+        "Aging biology",
+        "Cell metabolism"
+      ],
+      "description": "Castillo-Quan studies how lipid metabolism, redox biology, organelle function and proteostasis shape cellular resilience and aging.",
+      "source": "https://www.ohio.edu/directory/jorge-castillo-quan",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "Past public recruitment post",
+          "url": "https://www.linkedin.com/posts/castilloquan_phd-student-positions-activity-7503421998539309056-UplK"
+        }
+      ],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Past recruitment",
+      "past": "The CORA Lab recruited two Fall 2027 PhD students, then stopped accepting new expressions of interest on October 30, 2026 after receiving more than 250 inquiries.",
+      "fundingNote": "The historical lab call did not promise a specific award. Program funding was subject to ranking and availability.",
+      "contact": "Past recruitment only. Do not infer current capacity or email based on the expired call."
+    },
+    {
+      "id": "faculty-keyvan-hashtrudi-zaad",
+      "university": "Queen’s University",
+      "country": "Canada",
+      "city": "Kingston, ON",
+      "professor": "Keyvan Hashtrudi-Zaad",
+      "lab": "Interactive Robotics and Intelligent Systems Laboratory",
+      "degrees": [
+        "PhD",
+        "MASc"
+      ],
+      "fields": [
+        "Engineering",
+        "Computer science",
+        "Health sciences"
+      ],
+      "tags": [
+        "Rehabilitation robotics",
+        "Haptics"
+      ],
+      "description": "Hashtrudi-Zaad supervises rehabilitation robotics, telerobotics, haptics, mechatronics and control-systems research.",
+      "source": "https://iris.smithengineering.queensu.ca/join-us/",
+      "sourceType": "Lab",
+      "extra": [],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "khz@queensu.ca",
+      "fundingNote": "The current September 2027 calls list about C$30,000 per year for the PhD and C$28,000 per year for the domestic-only MASc.",
+      "contact": "Email a CV and transcripts. Use subject “PhD Position in Robotics for September 2027” or “Master’s Positions in Mechatronics and Haptics for September 2027” as applicable."
+    },
+    {
+      "id": "faculty-morteza-zihayat",
+      "university": "Toronto Metropolitan University",
+      "country": "Canada",
+      "city": "Toronto, ON",
+      "professor": "Morteza Zihayat",
+      "lab": "Human-Centered Machine Intelligence Lab",
+      "degrees": [
+        "PhD",
+        "MASc"
+      ],
+      "fields": [
+        "Computer science",
+        "Engineering",
+        "Social sciences"
+      ],
+      "tags": [
+        "Information retrieval",
+        "AI governance"
+      ],
+      "description": "Zihayat supervises generative search, LLM retrieval and evaluation, fair ranking, adversarial robustness and platform governance.",
+      "source": "https://hcmi.ee.torontomu.ca/join/",
+      "sourceType": "Lab",
+      "extra": [],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "mzihayat@torontomu.ca",
+      "fundingNote": "Positions depend on supervisory capacity and funding. The page lists external and university awards but does not promise lab funding.",
+      "contact": "Email a CV and short research statement, cite specific lab work and use “Prospective (PhD/MASc) Student | Your Name | Research Interest”. Include the program, intended term, prior thesis, papers or code. Apply formally only if invited."
+    },
+    {
+      "id": "faculty-benjamin-tan-ecu",
+      "university": "Edith Cowan University",
+      "country": "Australia",
+      "city": "Perth, WA",
+      "professor": "Benjamin Tan",
+      "lab": "School of Nursing and Midwifery",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Health sciences",
+        "Social sciences"
+      ],
+      "tags": [
+        "Cancer outcomes",
+        "Supportive care"
+      ],
+      "description": "Tan supervises quantitative research on cancer outcomes, symptom assessment and supportive-care needs using clinical and registry data.",
+      "source": "https://www.ecu.edu.au/scholarships/details/international-phd-scholarship-breast-cancer-outcomes-and-supportive-care-needs",
+      "sourceType": "University",
+      "extra": [],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "benjamin.tan@ecu.edu.au",
+      "fundingNote": "The linked international PhD scholarship pays A$37,500 per year for up to three years and tuition for up to four years, with partial visa reimbursement and single OSHC where applicable.",
+      "contact": "For the scholarship, email a CV with two academic referees, a one-page selection statement, transcripts and degree certificates, thesis details and English-language evidence."
+    },
+    {
+      "id": "faculty-krishna-nemali",
+      "university": "Purdue University",
+      "country": "USA",
+      "city": "West Lafayette, IN",
+      "professor": "Krishna Nemali",
+      "lab": "Controlled Environment Agriculture, Horticulture and Landscape Architecture",
+      "degrees": [
+        "MS"
+      ],
+      "fields": [
+        "Agriculture",
+        "Engineering"
+      ],
+      "tags": [
+        "Hydroponics",
+        "Sensors"
+      ],
+      "description": "Nemali studies sensing, automation and resource-efficient production in greenhouses and indoor agriculture.",
+      "source": "https://ag.purdue.edu/department/hla/hla-job-board/job-posting-web-version/ms-grad-research-assistantship-in-ceae.html",
+      "sourceType": "University",
+      "extra": [],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Program first",
+      "fundingNote": "The linked Fall or Summer 2027 MS research assistantship is active. The page does not list stipend, tuition or fee coverage.",
+      "contact": "Use the Purdue graduate application linked from the project page. The announcement does not invite direct email applications."
+    },
+    {
+      "id": "faculty-peng-cheng-latrobe",
+      "university": "La Trobe University",
+      "country": "Australia",
+      "city": "Melbourne, VIC",
+      "professor": "Peng Cheng",
+      "lab": "Community Energy Networks project",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Computer science",
+        "Environment"
+      ],
+      "tags": [
+        "Energy forecasting",
+        "Optimisation"
+      ],
+      "description": "Cheng supervises adaptive forecasting and optimisation for renewable energy, batteries, electric vehicles and flexible demand.",
+      "source": "https://www.latrobe.edu.au/study/scholarships/other/csiro-industry-phd-scholarship-program-adaptive-spatio-temporal-forecasting-and-optimisation-for-community-energy-networks",
+      "sourceType": "University",
+      "extra": [],
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "method": "Email welcome",
+      "email": "p.cheng@latrobe.edu.au",
+      "fundingNote": "The domestic-only CSIRO Industry PhD scholarship pays A$49,500 per year plus fee relief for four years.",
+      "contact": "For the scholarship EOI, email a previous thesis or publications, transcripts and an academic or research CV before January 31, 2027."
     }
   ]
 }
