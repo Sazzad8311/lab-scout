@@ -411,3 +411,19 @@ dialog::backdrop{background:rgb(14 32 61 / 43%)}
 @media(max-width:380px){
   .people .quick button:last-child{display:none}
 }
+/* Account links leave the browser-only shortlist independent. */
+.account-links{margin-left:auto;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.account-links .saved-link{margin-left:0}
+.tracker-link{min-height:42px;padding:0 15px;gap:6px}
+.tracker-link svg{width:17px;height:17px}
+.tracker-link .account-label{margin-left:-2px}
+.cloud-saves{padding:18px 21px;border-radius:13px;background:#edf4ff;margin:0 0 25px;display:flex;align-items:center;gap:20px;justify-content:space-between}
+.cloud-saves p{color:#425372;margin-top:5px;font-size:.94rem;line-height:1.5}
+.cloud-saves a{flex:none}
+.detail-actions .online-track{color:var(--blue);border-color:#b9cdf5}
+@media(max-width:1120px){.head-inner{gap:22px}.tracker-link .account-label{display:none}#main-nav{gap:20px}.account-links{gap:8px}}
+@media(min-width:701px) and (max-width:940px){.head-inner{gap:14px}#main-nav{gap:14px}#main-nav>button{display:none}.tracker-link{padding-inline:10px}.saved-link{padding-inline:10px}.head-inner .brand{font-size:1.38rem}}
+@media(min-width:701px) and (max-width:785px){.head-inner .saved-word,.tracker-link svg{display:none}}
+@media(max-width:700px){.head-inner{gap:8px}.tracker-link{min-height:38px;font-size:.875rem;padding-inline:11px}.cloud-saves{align-items:start;flex-direction:column;gap:12px}.detail-actions .online-track{white-space:nowrap}}
+@media(max-width:460px){.head-inner .saved-word,.tracker-link svg{display:none}.account-links{gap:6px}.account-links .saved-link{padding-inline:8px}}
+@media(max-width:380px){.head-inner{gap:4px}.head-inner .brand{font-size:1.22rem;gap:4px}.tracker-link{padding-inline:8px}.account-links .saved-link{padding:6px;border-color:transparent}}
