@@ -167,6 +167,16 @@ function badges(x) {
   }
   return '<div class="badges"><span class="badge degree">'+x.options.degree.map(esc).join(' / ')+'</span><span class="badge money '+(x.fundingType==='Conditional'?'conditional':'')+'">'+esc(x.amount||x.fundingType)+'</span>'+x.tags.slice(0,2).map(v=>'<span class="badge topic">'+esc(v)+'</span>').join('')+'</div>';
 }
+const studentTracker='https://labscout-tracker.sazzad8311.chatgpt.site/';
+function trackLink(x){
+  return '<a class="control online-track" href="'+studentTracker+'?entry='+encodeURIComponent(x.id)+'" rel="noreferrer">'+icon('user',17)+' Track online</a>';
+}
+function importLink(){
+  const list=savedIDs().filter(id=>/^[a-z0-9-]{1,150}$/.test(id)).slice(0,500);
+  // The fragment stays out of HTTP requests. Students review the import after signing in.
+  const items=list.map(id=>id+'.'+(saved[id].stage==='Closed'?9:Math.max(0,statuses.indexOf(saved[id].stage))));
+  return studentTracker+(items.length?'#saved='+items.join(','):'');
+}
 function saveBtn(x,long=false) {
   const set=!!saved[x.id];
   return '<button type="button" class="save-btn '+(long?'control':'icon-btn')+'" data-save="'+esc(x.id)+'" aria-pressed="'+set+'" aria-label="'+(set?'Remove from saved':'Save')+' '+esc(x.title)+'" title="'+(set?'Remove from saved':x.isProfile?'Save professor':'Save opportunity')+'">'+icon('bookmark',21)+(long?(set?'Saved':'Save'):'')+'</button>';
@@ -238,10 +248,11 @@ function storedRows() {
 }
 function renderSaved() {
   const items=storedRows();
-  const header='<div class="page-head"><div><h1>Saved</h1><p>Track professors and applications in this browser. Export a copy before switching devices.</p></div>'+
+  const header='<div class="page-head"><div><h1>Saved</h1><p>These bookmarks and stages are saved in this browser.</p></div>'+
     (items.length?'<button class="control" data-action="csv">'+icon('download',17)+' Export CSV</button>':'')+'</div>';
   const contents=items.length?'<div class="saved-rows">'+items.map(x=>'<article class="tracker">'+monogram(x.university||'Lab')+'<div><h3>'+(x.archived?esc(x.title):titleLink(x))+'</h3><p>'+esc(x.university)+'</p><span class="deadline">'+icon('clock',16)+(x.archived?'Archived by LabScout':dateLabel(x))+'</span></div><label class="control select-box"><span class="sr">Application status for '+esc(x.title)+'</span><select data-stage="'+esc(x.id)+'">'+statuses.map(v=>'<option '+(v===saved[x.id].stage?'selected':'')+'>'+v+'</option>').join('')+'</select>'+icon('down',17)+'</label>'+saveBtn(x)+'</article>').join('')+'</div>':empty('Your saved list is empty','Use the bookmark on a listing to save it here and track your progress.','explore','Explore opportunities');
-  $('#workspace').innerHTML=header+contents;
+  const online='<div class="cloud-saves"><div><strong>My application tracker</strong><p>Sign in with ChatGPT for free to track applications, email replies and follow-ups across devices. '+(items.length?'Review your browser saves before importing. Existing account entries stay unchanged.':'')+'</p></div><a class="primary" rel="noreferrer" href="'+importLink()+'">'+(items.length?'Review and import':'Open my tracker')+'</a></div>';
+  $('#workspace').innerHTML=header+online+contents;
 }
 function eventRows(){
   return positions.filter(x=>x.active&&(!onlySaved||saved[x.id])).flatMap(x=>x.events.map(t=>({...t,x}))).sort((a,b)=>a.date.localeCompare(b.date)||a.x.title.localeCompare(b.x.title));
@@ -290,7 +301,7 @@ function profileDetails(x) {
     '<h3>Funding</h3><p>'+esc(x.fundingNote&&!x.needsReview?x.fundingNote:caution)+'</p>'+
     '<div class="sources"><span>Source checked '+fmt(x.checked)+'</span>'+x.extra.map(a=>sourceLink(a.url,a.label)).join('')+'</div>'+
     '<div class="detail-actions">'+sourceLink(x.source,x.derived?'View previous notice':x.sourceType==='Lab'?'Visit lab website':x.sourceType==='LinkedIn'?'Read LinkedIn post':x.sourceType==='University'?'Visit university page':'Visit faculty page','primary')+
-    saveBtn(x,true)+'<button class="control copy-btn" data-action="share">'+icon('link',18)+' Copy link</button></div>');
+    trackLink(x)+saveBtn(x,true)+'<button class="control copy-btn" data-action="share">'+icon('link',18)+' Copy link</button></div>');
 }
 function openDetails(id,push=true) {
   const x=allRecords.get(id);
@@ -312,7 +323,7 @@ function openDetails(id,push=true) {
     '<h3>Funding'+(x.amount?' · '+esc(x.amount):'')+'</h3><p>'+esc(x.funding)+'</p><h3>Who can apply</h3><p>'+esc(x.eligibility)+' '+esc(x.international==='Unspecified'?'The call does not confirm international eligibility.':x.international==='International welcome'?'International applicants may apply.':'')+'</p>'+
     cross+'<h3>How to apply</h3><p>'+esc(x.apply)+'</p><div class="dates">'+(dated?'<ul>'+dated+'</ul>':'')+(x.untilFilled?'<p>Applications are reviewed until the position is filled. Apply early.</p>':!dated?'<p>No closing date is listed. Confirm the program deadline with the university.</p>':'')+
     (x.events.length&&x.active?'<button class="link-btn" data-action="ical">'+icon('calendar',16)+' Add to calendar</button>':'')+'</div>'+
-    '<div class="sources"><span>'+esc(x.sourceType)+' source · Checked '+fmt(x.checked)+'</span>'+x.extra.map(a=>sourceLink(a.url,a.label)).join('')+'</div><div class="detail-actions">'+sourceLink(x.source,x.sourceType==='LinkedIn'?'View LinkedIn post':'View original listing','primary')+saveBtn(x,true)+'<button class="control copy-btn" data-action="share">'+icon('link',18)+' Copy link</button></div>');
+    '<div class="sources"><span>'+esc(x.sourceType)+' source · Checked '+fmt(x.checked)+'</span>'+x.extra.map(a=>sourceLink(a.url,a.label)).join('')+'</div><div class="detail-actions">'+sourceLink(x.source,x.sourceType==='LinkedIn'?'View LinkedIn post':'View original listing','primary')+trackLink(x)+saveBtn(x,true)+'<button class="control copy-btn" data-action="share">'+icon('link',18)+' Copy link</button></div>');
 }
 function about() {
   closeMenu();
@@ -323,7 +334,7 @@ function about() {
   '<p>The GRA filter finds graduate research assistantships. Some labs offer a choice of research or teaching appointments. Check each listing for the funding terms and ask which appointment you would receive.</p>'+
   '<h3>Finding an opening</h3><p>Select several options within a filter to include any of them. Different filters work together. “Master’s” includes thesis degrees such as MSc, MASc and MPhil. The eligibility filter reflects what the announcement states.</p>'+
   '<h3>Dates and applications</h3><p>“Newest first” uses the date added to LabScout. Priority dates are for early review or funding. After the last application deadline, a call leaves Explore. Look under Professors to find the supervisor and past calls. Listings also leave Explore after 45 days without a source check. Labs may fill places earlier.</p>'+
-  '<p>Open the original listing to confirm requirements before applying. LabScout never collects application documents. Saved positions and their statuses stay in this browser. Calendar exports are snapshots.</p>'+
+  '<p>Open the original listing to confirm requirements before applying. LabScout never collects application documents. Bookmarks stay in this browser. Use Saved to import them into your free student tracker. <a class="link-btn" href="'+studentTracker+'">Sign in with ChatGPT</a> to update private application stages, email replies and follow-up dates on any device. LabScout never sends email for you.</p>'+
   '<div class="sources">Last directory search · '+fmt(data.lastSearch)+'</div>');
 }
 function persistSaved(){
