@@ -11,7 +11,7 @@
   const day=86400000;
   const dateRE=/^\d{4}-\d{2}-\d{2}$/;
   const iso=d=>d.toISOString().slice(0,10);
-  const datestring=s=>dateRE.test(s)&&Number.isFinite(Date.parse(s))&&iso(new Date(s))===s;
+  const datestring=s=>typeof s==='string'&&dateRE.test(s)&&Number.isFinite(Date.parse(s))&&iso(new Date(s))===s;
   const dateIn=(tz,d=new Date())=>new Intl.DateTimeFormat('sv-SE',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
   function zone(x) {
     if (x.timezone) return x.timezone;
@@ -23,6 +23,7 @@
     return 'America/New_York';
   }
   function urlOK(str) {
+    if(typeof str!=='string'||!/^https:\/\//i.test(str)||/[\x00-\x20\x7f\\]|%0[ad]/i.test(str))return false;
     try { const u=new URL(str); return u.protocol==='https:' && !u.username && !u.password && u.hostname.includes('.') && !/\s/.test(str) } catch {return false}
   }
   function validate(data) {
@@ -35,7 +36,9 @@
       for(const k of required){
         if(typeof x[k]!=='string'||!x[k].trim()) fail(k);
       }
-      if(!/^[a-z0-9-]+$/.test(x.id)||x.id.startsWith('past-')||seen.has(x.id)) fail('id');
+      // Computed fields must come from the directory, never from feed content.
+      if(['__proto__','constructor','prototype','prior','current','derived','isProfile','archived','needsReview'].some(k=>Object.hasOwn(x,k))) fail('reserved field');
+      if(Object.hasOwn(Object.prototype,x.id)||x.id==='new'||x.id.startsWith('personal-')||!/^[a-z0-9-]{1,150}$/.test(x.id)||x.id.startsWith('past-')||seen.has(x.id)) fail('id');
       seen.add(x.id);
       if(!datestring(x.checked)||!datestring(x.added)||x.checked<x.added||x.checked>data.lastSearch) fail('review dates');
       if(!countries.includes(x.country)||!sources.includes(x.sourceType))fail('category');
@@ -50,7 +53,7 @@
         people.add(key);
         if(!methods.includes(x.method))fail('contact method');
         if(x.method==='Email welcome'&&!x.email)fail('missing contact');
-        if(x.email!==undefined&&!/^[a-z0-9._+-]+@[a-z0-9.-]+[.][a-z]{2,}$/i.test(x.email))fail('email');
+        if(x.email!==undefined&&(typeof x.email!=='string'||!/^[a-z0-9._+-]+@[a-z0-9.-]+[.][a-z]{2,}$/i.test(x.email)))fail('email');
         if(x.method==='Past recruitment'&&(!x.past||x.email))fail('historical contact');
         for(const k of ['past','fundingNote'])if(x[k]!==undefined&&(typeof x[k]!=='string'||!x[k].trim()))fail(k);
         if(['fundingType','amount','untilFilled','dates','researchAssistantship','closed','expires'].some(k=>k in x))fail('opening data on professor');

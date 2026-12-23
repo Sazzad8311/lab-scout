@@ -91,3 +91,9 @@ for(const invalid of [{method:'Past recruitment',past:'Closed'},{amount:'$500'},
   assert.throws(()=>D.validate({...fixture,professors:[{...invited,...invalid}]}));
 }
 console.log(people.length,'professors,',people.filter(p=>p.method==='Email welcome').length,'email invitations,',people.filter(p=>p.options.history.length).length,'with past calls.');
+
+for (const patch of [
+  {source:'https://user@example.org/path'}, {id:'constructor'}, {id:'personal-one'},
+  {source:'https://example.org/%0A'}, {extra:[{label:'Link',url:['https://example.org']}]},
+  {isProfile:true}, {prior:[]}, {dates:[{date:['2027-01-01'],label:'Deadline',kind:'due'}]}
+]) assert.throws(()=>D.validate({...fixture,openings:[{...old,...patch}]}));

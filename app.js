@@ -47,7 +47,7 @@ const marks={
   'Southern Cross University':['SC','#185d6e'],'University of Maine':['M','#1d5283'],'University of North Dakota':['ND','#087753'],'Concordia University':['C','#822440']
 };
 function monogram(name) {
-  const [letter,color,trim]=marks[name]||[name.split(' ').filter(t=>/^[A-Z]/.test(t)).map(t=>t[0]).slice(0,2).join('')||'U','#2c59a0'];
+  const [letter,color,trim]=(Object.hasOwn(marks,name)&&marks[name])||[name.split(' ').filter(t=>/^[A-Z]/.test(t)).map(t=>t[0]).slice(0,2).join('')||'U','#2c59a0'];
   let inside;
   if(letter==='A') inside='<path fill="'+color+'" stroke="#edb942" stroke-width="2" paint-order="stroke" fill-rule="evenodd" d="M7 43v-6h4L21 9h13L44 37h4v6H31v-6h4l-1.5-5h-12L20 37h4v6Zm17-18h7l-3.5-11Z"/>';
   else if(letter==='M'&&name.startsWith('McGill')) inside='<path d="M10 9h35v18c0 11-8 16-17.5 20C18 43 10 38 10 27Z" fill="'+color+'"/><path d="M12 11h31v11H12Z" fill="white"/>'+[17,27.5,38].map(x=>'<path fill="'+color+'" transform="translate('+x+' 16.5)" d="M0-4-1-2-2-3-1.8 0-4-1-3 1-4 2-.4 2.4 0 4 .4 2.4 4 2 3 1 4-1 1.8 0 2-3 1-2Z"/>').join('')+'<path fill="#fff" d="M17 26q4-1 10 2v10q-6-3-10-2Zm21 0q-4-1-10 2v10q6-3 10-2Z"/><path stroke="#fff" fill="none" d="M15 28v10q7-.8 12.5 2 6-2.8 12.5-2V28"/>';
@@ -72,7 +72,7 @@ const heroDefault=[$('#hero-title').innerHTML,$('.hero p').textContent];
 const modal=$('#modal'),drawer=$('#filter-drawer');
 let data,rows=[],filters={},route='explore',entry=null,ready=false,toastTimer,searchTimer,restoreFocus=null;
 let saved=readLocal('saved',{}), view=readLocal('view','list')==='grid'?'grid':'list',limit=10,month='',onlySaved=false;
-const savedIDs=()=>Object.keys(saved).filter(k=>saved[k]&&typeof saved[k]==='object');
+const savedIDs=()=>Object.keys(saved).filter(k=>/^[a-z0-9-]{1,150}$/.test(k)&&!Object.hasOwn(Object.prototype,k)&&saved[k]&&typeof saved[k]==='object');
 function toast(message) {
   clearTimeout(toastTimer);
   const place=modal.open?modal:document.body;
@@ -99,7 +99,7 @@ function getParams() {
   $('#sort').value=filters.sort;
 }
 function directoryURL(current=route,id=null) {
-  const url=new URL(location.pathname,location.href);
+  const url=new URL(location.href);url.search='';url.hash='';
   if(current!=='explore')url.searchParams.set('page',current);
   if(current===route&&isDirectory()) {
     if(filters.q)url.searchParams.set('q',filters.q);
@@ -364,14 +364,14 @@ function downloadFile(text,filename,mime) {
   const a=document.createElement('a');a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);
 }
 function exportCSV() {
-  const cell=v=>{let s=String(v??'');if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+  const cell=v=>{let s=String(v??'');if(/^[\s\p{Cf}]*[=+@\-\t\r\n＝＋－＠]/u.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
   const lines=[['Opportunity or professor','University','Country','Professor','Status','Degree','Funding','Upcoming dates','Source','Contact method','Email'],...storedRows().map(x=>[x.title,x.university,x.country,x.professor,saved[x.id].stage,x.degrees?.join(' / '),x.active?x.funding:dateLabel(x),x.active?x.events.map(t=>t.label+' '+t.date).join(' | '):'',x.source,x.method,x.email])];
   downloadFile('\ufeff'+lines.map(l=>l.map(cell).join(',')).join('\r\n'),'labscout-saved.csv','text/csv;charset=utf-8');
 }
 function calendar(events) {
   if(!events.length)return;
   const z=s=>s.replaceAll('-','');
-  const safe=s=>s.replaceAll('\\','\\\\').replaceAll(';','\\;').replaceAll(',','\\,').replace(/\r?\n/g,'\\n');
+  const safe=s=>s.replaceAll('\\','\\\\').replaceAll(';','\\;').replaceAll(',','\\,').replace(/\r\n?|\n/g,'\\n');
   const stamp=new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
   const lines=['BEGIN:VCALENDAR','VERSION:2.0','CALSCALE:GREGORIAN','PRODID:-//LabScout//Funding deadlines//EN'];
   for(const {date,label,kind,x} of events) {
@@ -439,7 +439,7 @@ document.addEventListener('click',e=>{
     case 'explore': navigate('explore',true);break;
     case 'about': about();break;
     case 'close': closeModal();break;
-    case 'share': {const url=new URL(location.pathname,location.href);const item=allRecords.get(entry);if(item?.isProfile)url.searchParams.set('page','professors');url.searchParams.set(item?.isProfile?'profile':'opening',entry);copy(url.href);break}
+    case 'share': {const url=new URL(location.href);url.search='';url.hash='';const item=allRecords.get(entry);if(item?.isProfile)url.searchParams.set('page','professors');url.searchParams.set(item?.isProfile?'profile':'opening',entry);copy(url.href);break}
     case 'share-search': copy(directoryURL().href);break;
     case 'more': showRows();break;
     case 'filters': syncFilterPanel();drawer.showModal();break;
@@ -497,23 +497,14 @@ function buildQuick() {
 
 }
 async function fetchData(href) {
-  const r=await fetch(href,{cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(12000)});
+  const r=await fetch(href,{mode:'same-origin',redirect:'error',cache:'no-cache',credentials:'omit',signal:AbortSignal.timeout(12000)});
   if(!r.ok)throw Error('No directory response');
   return D.validate(await r.json());
 }
-const githubFeed='https://sazzad8311.github.io/labscout/opportunities.json';
-const mirror=/\.chatgpt(?:-team)?\.site$/.test(location.hostname);
 async function loadBoard() {
   try {
-    const local=await fetchData('opportunities.json');populate(local);
-    if(mirror) {
-      try {
-        const newer=await fetchData(githubFeed);
-        if(newer.lastSearch>local.lastSearch)populate(newer);
-      } catch {/* The bundled edition works independently of the public feed. */}
-    }
-  } catch (err) {
-    console.error(err);
+    populate(await fetchData('opportunities.json'));
+  } catch {
     $('#cards').innerHTML=empty('The directory could not load','Check your internet connection and reload the listings.','retry','Try again','info');
     $('#cards').setAttribute('aria-busy','false');
   }
