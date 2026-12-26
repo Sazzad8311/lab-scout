@@ -1,6 +1,388 @@
 {
-  "lastSearch": "2026-12-22",
+  "lastSearch": "2026-12-26",
   "openings": [
+    {
+      "id": "esf-mikulewicz-timbuctoo-ms-27",
+      "title": "Climate education and career outcomes",
+      "university": "SUNY College of Environmental Science and Forestry",
+      "country": "USA",
+      "city": "Syracuse, NY",
+      "timezone": "America/New_York",
+      "professor": "Michal Mikulewicz",
+      "lab": "Timbuctoo Climate Science and Careers Institute",
+      "degrees": [
+        "MS"
+      ],
+      "fields": [
+        "Social sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Climate justice",
+        "Education evaluation"
+      ],
+      "start": "August 2027",
+      "description": "Use surveys, interviews and document analysis to examine how a climate education program shapes participants’ educational and career paths. The academic year is based in Syracuse, with summer work in the Adirondacks.",
+      "fundingType": "Fully funded",
+      "amount": "",
+      "funding": "Four semesters of support cover tuition up to the out-of-state rate, fees, insurance and an academic-year stipend. Summer salary depends on the research design. The call does not give an amount.",
+      "international": "Unspecified",
+      "eligibility": "Applicants should connect their experience to climate or environmental justice, education or program evaluation. Confirm college admissions requirements for the thesis MS.",
+      "apply": "Email a résumé and a cover letter of up to two pages explaining your fit to mmikulew@esf.edu and pbhai@esf.edu by January 31. Check the separate thesis MS application requirements.",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "label": "Project application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://www.esf.edu/timbuctoo/assets/grad-student-opportunity.pdf",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.esf.edu/faculty/mikulewicz/index.php"
+        },
+        {
+          "label": "Thesis MS program",
+          "url": "https://www.esf.edu/academics/graduate/environmental-studies.php"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "clemson-ohalloran-grazing-phd-27",
+      "title": "Grazing and fire in southeastern pine forests",
+      "university": "Clemson University",
+      "country": "USA",
+      "city": "Clemson, SC",
+      "timezone": "America/New_York",
+      "professor": "Lydia O’Halloran",
+      "lab": "Department of Forestry and Environmental Conservation",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Agriculture",
+        "Environment",
+        "Life sciences"
+      ],
+      "tags": [
+        "Fire ecology",
+        "Grazing management"
+      ],
+      "start": "May 2027",
+      "description": "Run field experiments and assess vegetation and soils to test how cattle grazing affects pine flatwoods and other fire-maintained forests. Don Hagan co-supervises.",
+      "fundingType": "Fully funded",
+      "amount": "",
+      "funding": "Three years of support combine a donor-funded research assistantship and departmental teaching assistantships, with a tuition waiver and health insurance. No stipend figure is posted.",
+      "international": "Unspecified",
+      "eligibility": "Review the lab’s fieldwork and degree requirements. Experience with R or GIS, vegetation surveys, plant identification and research writing is preferred.",
+      "apply": "Email lohallo@clemson.edu a letter of interest, résumé, statement of purpose under 1,000 words, unofficial transcripts, GRE scores if available, publication examples and three reference contacts. Review begins January 15. Check the separate Forest Resources application.",
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "label": "Application review begins",
+          "kind": "priority"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://sites.google.com/view/lydia-ohalloran-lab/current-openings",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Lydia O’Halloran faculty profile",
+          "url": "https://www.clemson.edu/cafls/faculty_staff/profiles/lohallo"
+        },
+        {
+          "label": "Don Hagan faculty profile",
+          "url": "https://www.clemson.edu/cafls/faculty_staff/profiles/dhagan"
+        },
+        {
+          "label": "Forest Resources PhD",
+          "url": "https://www.clemson.edu/cafls/academics/graduate/forest-resources.html"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "researchAssistantship": true
+    },
+    {
+      "id": "uvic-thompson-exoplanets-msc-27",
+      "title": "Exoplanets with Gaia and high-contrast imaging (MSc)",
+      "university": "University of Victoria",
+      "country": "Canada",
+      "city": "Victoria, BC",
+      "timezone": "America/Vancouver",
+      "professor": "William Thompson",
+      "lab": "Department of Physics and Astronomy",
+      "degrees": [
+        "MSc"
+      ],
+      "fields": [
+        "Physical sciences",
+        "Mathematics"
+      ],
+      "tags": [
+        "Exoplanets",
+        "Astrometry"
+      ],
+      "start": "September 2027 or later",
+      "description": "Use Gaia astrometry, telescope imaging or statistical methods to detect and characterize exoplanets in Thompson’s new group. Thompson is due to join UVic in July 2027.",
+      "fundingType": "Funded",
+      "amount": "",
+      "funding": "UVic funding can combine research assistantships, teaching assistantships and awards. Thompson describes MSc places as fully funded. Students pay tuition and living costs from the package. Eligible international students within the guarantee can receive a C$1,740 annual tuition offset award. Ask Thompson for the MSc offer, including the amount, duration and balance after fees. The separate C$27,000 one-year CGRS-M competition had a December 1 deadline for eligible Canadian applicants.",
+      "international": "International welcome",
+      "eligibility": "Applicants with physics, astronomy or a related background are welcome. Prior exoplanet work is unnecessary. Check English-language requirements if applicable.",
+      "apply": "Email wthompson@uvic.ca with a CV, unofficial transcripts and a brief note on your interests. State the MSc and entry year, then name Thompson as a potential supervisor in the UVic application. After December 1, applications can be considered if places remain and are ineligible for UVic entrance scholarships.",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "label": "First-round admission and entrance awards",
+          "kind": "priority"
+        },
+        {
+          "date": "2027-08-01",
+          "label": "Latest September application consideration, if space remains",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://sefffal.github.io/students.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "MSc program and dates",
+          "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-msc.php"
+        },
+        {
+          "label": "Department funding rules",
+          "url": "https://www.uvic.ca/science/physics/prospective/graduate/financial/index.php"
+        },
+        {
+          "label": "Original MSc recruitment notice",
+          "url": "https://www.casca.ca/post/graduate-positions-in-astronomy"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "researchAssistantship": true
+    },
+    {
+      "id": "uvic-thompson-exoplanets-phd-27",
+      "title": "Exoplanets with Gaia and high-contrast imaging (PhD)",
+      "university": "University of Victoria",
+      "country": "Canada",
+      "city": "Victoria, BC",
+      "timezone": "America/Vancouver",
+      "professor": "William Thompson",
+      "lab": "Department of Physics and Astronomy",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Physical sciences",
+        "Mathematics"
+      ],
+      "tags": [
+        "Exoplanets",
+        "Astrometry"
+      ],
+      "start": "September 2027 or later",
+      "description": "Use Gaia astrometry, telescope imaging or statistical methods to detect and characterize exoplanets in Thompson’s new group. Thompson is due to join UVic in July 2027.",
+      "fundingType": "Funded",
+      "amount": "",
+      "funding": "UVic funding can combine research assistantships, teaching assistantships and awards. Students pay tuition and living costs from the package. Eligible international students within the guarantee can receive a C$1,740 annual tuition offset award. Ask Thompson for the PhD offer, including the amount, duration and balance after fees.",
+      "international": "International welcome",
+      "eligibility": "Check UVic’s Physics PhD entry qualifications. Quantitative and computational interests are a good fit. Check English-language requirements if applicable.",
+      "apply": "Email wthompson@uvic.ca with a CV, unofficial transcripts and a brief note on your interests. State the PhD and entry year, then name Thompson as a potential supervisor in the UVic application. After December 1, applications can be considered if places remain and are ineligible for UVic entrance scholarships.",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "label": "First-round admission and entrance awards",
+          "kind": "priority"
+        },
+        {
+          "date": "2027-08-01",
+          "label": "Latest September application consideration, if space remains",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://sefffal.github.io/students.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "PhD program and dates",
+          "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/physics-and-astronomy-cred/physics-phd.php"
+        },
+        {
+          "label": "Department funding rules",
+          "url": "https://www.uvic.ca/science/physics/prospective/graduate/financial/index.php"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "researchAssistantship": true
+    },
+    {
+      "id": "monash-gray-sexisms-phd-27",
+      "title": "Intersectional sexisms in Australian universities",
+      "university": "Monash University",
+      "country": "Australia",
+      "city": "Clayton, VIC",
+      "timezone": "Australia/Melbourne",
+      "professor": "Emily M. Gray",
+      "lab": "School of Education and Culture",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Higher education",
+        "Gender studies"
+      ],
+      "start": "By April 2027, with possible flexibility",
+      "description": "Study how LGBTIQA+ academics experience Australian higher education, where they work and which support systems they draw on. Jacqueline Ullman and Lucy Nicholas co-supervise.",
+      "fundingType": "Fully funded",
+      "amount": "A$41,000/yr",
+      "funding": "Monash advertises this ARC-linked PhD as fully funded, with A$41,000 per year over 3.5 years. The specific fee and allowance details are not itemized in the project notice.",
+      "international": "Domestic only",
+      "eligibility": "Australian or New Zealand citizens and Australian permanent residents only. Candidates must meet doctoral entry requirements, enrol full-time on campus and have no prior PhD. Relevant knowledge of feminist and queer theory and LGBTIQA+ communities is preferred.",
+      "apply": "Use the scholarship expression-of-interest form and submit a three- to four-page proposal. Follow the Faculty of Education proposal guidelines. Direct process questions to edu-gradresearch@monash.edu.",
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "label": "Scholarship EOI, 11:55 p.m. AEDT",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://careers.pageuppeople.com/mob/513/ind/en/job/699400/monash-education-phd-scholarship-hitting-the-limits-intersectional-sexisms-in-australian-universities",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Principal supervisor profile",
+          "url": "https://research.monash.edu/en/persons/emily-gray/"
+        },
+        {
+          "label": "LinkedIn announcement by co-supervisor",
+          "url": "https://www.linkedin.com/posts/jacqueline-ullman-8882889_2026-monash-education-phd-scholarship-hitting-activity-7485917543866728448-_UvL"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "wsu-hastings-justice-phd-27",
+      "title": "Legal needs and access to justice",
+      "university": "Western Sydney University",
+      "country": "Australia",
+      "city": "Parramatta, NSW",
+      "timezone": "Australia/Sydney",
+      "professor": "Catherine Hastings",
+      "lab": "Institute for Culture and Society",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Access to justice",
+        "Social policy"
+      ],
+      "start": "January 4, 2027",
+      "description": "Study causes of unmet legal needs and their effects on people experiencing overlapping disadvantages, with Kate Davies at the Law and Justice Foundation of NSW.",
+      "fundingType": "Fully funded",
+      "amount": "A$45,188/yr",
+      "funding": "Three years of tax-free stipend support at A$45,188 per year, including a A$10,000 annual Foundation top-up, with an RTP Fee Offset. Conference, fieldwork and related expenses were subject to approval.",
+      "international": "Domestic only",
+      "eligibility": "Australian domestic applicants with first-class honours, a coursework master’s with at least 25% research, a research master’s or an equivalent qualification.",
+      "apply": "The call required contact with the supervisor before an online EOI by noon AEDT on October 22. Applicants with approved EOIs then submitted a full application with a proposal of up to 2,000 words, CV with two referees, certified transcripts and a one-page eligibility statement.",
+      "dates": [
+        {
+          "date": "2026-10-22",
+          "label": "Required preliminary EOI, noon AEDT",
+          "kind": "due"
+        },
+        {
+          "date": "2026-10-31",
+          "label": "Final application",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": false,
+      "source": "https://lawfoundation.net.au/news/phd-scholarship-offered-in-partnership-with-western-sydney-university/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Supervisor LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/c-hastings_phd-scholarship-application-information-activity-7500356592362717184-NBQp"
+        },
+        {
+          "label": "University profile",
+          "url": "https://researchers.westernsydney.edu.au/en/persons/catherine-hastings/"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "calgary-rothenburger-one-health-msc-26",
+      "title": "Wildlife and domestic animal disease surveillance",
+      "university": "University of Calgary",
+      "country": "Canada",
+      "city": "Calgary, AB",
+      "timezone": "America/Edmonton",
+      "professor": "Jamie Rothenburger",
+      "lab": "Faculty of Veterinary Medicine",
+      "degrees": [
+        "MSc"
+      ],
+      "fields": [
+        "Life sciences",
+        "Health sciences"
+      ],
+      "tags": [
+        "Wildlife health",
+        "One Health"
+      ],
+      "start": "September 2026",
+      "description": "Earlier thesis MSc call for wildlife health research in Alberta and collaborative work across veterinary medicine and public health.",
+      "fundingType": "Fully funded",
+      "amount": "C$34,000/yr",
+      "funding": "The supervisor advertised full funding at C$34,000 per year. Teaching assistantships and competitive awards could provide additional support. The notice does not itemize tuition coverage.",
+      "international": "Unspecified",
+      "eligibility": "Applicants needed a DVM or relevant biological, wildlife or infectious disease training. Canadian citizens and permanent residents had priority to meet the program timeline.",
+      "apply": "The call asked applicants to email a single PDF with an introduction stating project interests and experience, CV, unofficial transcripts and two reference contacts. Candidates had to be identified before the June 1 university deadline.",
+      "dates": [
+        {
+          "date": "2026-06-01",
+          "label": "University application for this intake",
+          "kind": "due"
+        }
+      ],
+      "untilFilled": true,
+      "source": "https://www.linkedin.com/posts/jamie-rothenburger_msc-opportunities-one-health-and-emerging-activity-7457921987286560768-is5p",
+      "sourceType": "LinkedIn",
+      "extra": [
+        {
+          "label": "Supervisor’s opportunities page",
+          "url": "https://jamierothenburger.ca/opportunities/"
+        },
+        {
+          "label": "Lab project notice",
+          "url": "https://jamierothenburger.ca/staging/2863/wp-content/uploads/2026/06/MSc-Emerging-Zoonotic-Disease_EM_3.pdf"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26"
+    },
     {
       "id": "fsu-zhang-edgeai-27",
       "title": "Edge AI, wireless networking and AI for health",
@@ -56,7 +438,7 @@
         }
       ],
       "added": "2026-12-22",
-      "checked": "2026-12-22"
+      "checked": "2026-12-26"
     },
     {
       "id": "gmu-moore-flower-27",
@@ -1361,7 +1743,7 @@
         }
       ],
       "added": "2026-12-21",
-      "checked": "2026-12-21"
+      "checked": "2026-12-26"
     },
     {
       "id": "ku-ahn-climate-27",
@@ -1518,6 +1900,10 @@
         {
           "label": "Engineering research scholarship",
           "url": "https://www.sydney.edu.au/scholarships/b/faculty-of-engineering-research-scholarship.html"
+        },
+        {
+          "label": "Earlier LinkedIn announcement for the 2027 cohort",
+          "url": "https://www.linkedin.com/posts/xingquan-wang-aa39001ba_im-delighted-to-share-that-i-have-officially-activity-7492472382029254656-3e61"
         }
       ],
       "added": "2026-12-20",
@@ -2003,7 +2389,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-21"
+      "checked": "2026-12-26"
     },
     {
       "id": "usc-mosaic-27",
@@ -2113,7 +2499,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-22",
+      "checked": "2026-12-26",
       "expires": "2027-01-31"
     },
     {
@@ -2142,7 +2528,7 @@
       "description": "Identify what needs to change across the construction industry for workers and robots to share tasks safely. Study the concerns of workers and other industry participants.",
       "international": "Unspecified",
       "eligibility": "You must be able to start by January 2027 and have construction experience, a relevant qualification and experience applying automation or technology in construction.",
-      "apply": "Check availability immediately with shine@rmit.edu.au. Identify the project and attach a CV describing your experience in construction and automation. The university gives a latest start month without an application deadline.",
+      "apply": "Email shine@rmit.edu.au with a CV describing construction and automation experience. The page displays a December 2031 scholarship eligibility end date and separately requires a January 2027 start. Confirm immediate availability and the application cutoff with the team.",
       "dates": [],
       "untilFilled": false,
       "source": "https://www.rmit.edu.au/scholarships/research/phd-scholarship-in-preconditions-for-healthy-safe-and-sustainable-implementation-of-human-robot-teaming-solutions-in-the-construction-industry",
@@ -2154,7 +2540,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-26",
       "expires": "2027-01-31"
     },
     {
@@ -2497,7 +2883,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-22"
+      "checked": "2026-12-26"
     },
     {
       "id": "queens-iris-27",
@@ -2742,7 +3128,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-26",
       "researchAssistantship": true
     },
     {
@@ -2975,7 +3361,7 @@
       "description": "Investigate how metal catalysts can create new routes to molecules that are hard to make using existing reactions.",
       "international": "International welcome",
       "eligibility": "Applicants should have experience with chemical synthesis, purification and structural analysis.",
-      "apply": "Contact the supervisor, then apply online using the original project title. Include signed supervisory support, a proposal and CV with two referees. The university asks for submission before January 15.",
+      "apply": "Contact Alex Bissember and obtain signed supervisory support. Apply online under the original project title with a research proposal, CV and two referees. The published closing date is January 15.",
       "dates": [
         {
           "date": "2027-01-15",
@@ -2988,7 +3374,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-26"
     },
     {
       "id": "mcgill-frigon-27",
@@ -3011,13 +3397,13 @@
         "Bioinformatics",
         "Water treatment"
       ],
-      "start": "September 2027",
+      "start": "As soon as possible, no later than Fall 2027",
       "fundingType": "Funded",
       "amount": "",
       "funding": "NSERC Alliance Advantage funds this research position. The lab does not list an individual stipend.",
       "description": "Study whether the microbes entering wastewater plants change greenhouse gas emissions, combining process models with genomic data.",
-      "international": "Unspecified",
-      "eligibility": "Relevant experience in process modeling, microbial ecology or bioinformatics can support your application.",
+      "international": "International welcome",
+      "eligibility": "The project welcomes relevant backgrounds in engineering, biotechnology, systems biology or related disciplines. The MSc and PhD programs publish the same January 1 fall deadline for domestic and international applicants.",
       "apply": "Contact dominic.frigon@mcgill.ca promptly. A separate departmental application is due by January 1.",
       "dates": [
         {
@@ -3040,7 +3426,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-21"
+      "checked": "2026-12-26"
     },
     {
       "id": "uq-blood-27",
@@ -3122,7 +3508,7 @@
       "sourceType": "Faculty",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-26"
     },
     {
       "id": "tmu-loffi-27",
@@ -3158,7 +3544,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-26"
     },
     {
       "id": "sydney-stigma-27",
@@ -3236,7 +3622,7 @@
       "description": "Evaluate a computer-assisted vocabulary intervention for Spanish-English bilingual children with developmental language disorder.",
       "international": "Unspecified",
       "eligibility": "Applicants need a relevant master’s degree or higher and a thesis or equivalent research project.",
-      "apply": "Contact j.riveraperez@tcu.edu and complete the TCU Health Sciences doctoral application. Submit all materials for priority review.",
+      "apply": "Contact j.riveraperez@tcu.edu and complete the TCU Health Sciences doctoral application. January 15 is the date priority review starts for complete applications. Late applications may be considered if space remains.",
       "dates": [
         {
           "date": "2027-01-15",
@@ -3258,7 +3644,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-26"
     },
     {
       "id": "polymtl-robots-27",
@@ -3294,7 +3680,7 @@
       "sourceType": "University",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-26"
     },
     {
       "id": "scu-phosphorus-27",
@@ -3620,7 +4006,7 @@
       "start": "August 2027",
       "fundingType": "Fully funded",
       "amount": "US$24,000/yr",
-      "funding": "Teaching and research work supports a stipend, full tuition and health insurance.",
+      "funding": "The lab states that combined teaching and research assistantships provide a US$24,000 annual stipend, full tuition and health insurance support.",
       "description": "Examine how nutrients and watershed processes influence algal blooms in high-elevation lakes.",
       "international": "Unspecified",
       "eligibility": "A bachelor’s degree by the start date and minimum 3.2 GPA are required.",
@@ -3637,7 +4023,8 @@
       "sourceType": "Faculty",
       "extra": [],
       "added": "2026-12-19",
-      "checked": "2026-12-19"
+      "checked": "2026-12-26",
+      "researchAssistantship": true
     },
     {
       "id": "concordia-tide-phd-27",
@@ -5598,7 +5985,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "email": "m.dressler@unsw.edu.au",
       "fundingNote": "UNSW offers different levels of scholarship support. Confirm whether a specific award includes living costs as well as tuition."
     },
@@ -5633,7 +6020,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "email": "apidgeon@wisc.edu",
       "fundingNote": "SILVIS says students are accepted only when tuition and living costs are covered. Ask which assistantships or fellowship routes are available for your year."
     },
@@ -5699,7 +6086,7 @@
         }
       ],
       "added": "2026-12-19",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "email": "jing.zhang@anu.edu.au"
     },
     {
@@ -6645,6 +7032,430 @@
       "email": "p.cheng@latrobe.edu.au",
       "fundingNote": "The domestic-only CSIRO Industry PhD scholarship pays A$49,500 per year plus fee relief for four years.",
       "contact": "For the scholarship EOI, email a previous thesis or publications, transcripts and an academic or research CV before January 31, 2027."
+    },
+    {
+      "id": "faculty-brahney",
+      "professor": "Janice Brahney",
+      "university": "Utah State University",
+      "city": "Logan, UT",
+      "country": "USA",
+      "timezone": "America/Denver",
+      "lab": "Environmental Biogeochemistry Lab",
+      "degrees": [
+        "PhD",
+        "MS"
+      ],
+      "fields": [
+        "Environment",
+        "Physical sciences",
+        "Life sciences"
+      ],
+      "tags": [
+        "Biogeochemistry",
+        "Mountain lakes"
+      ],
+      "description": "Studies atmospheric deposition, water quality and contaminant movement in mountain lakes, streams and soils.",
+      "method": "Email welcome",
+      "contact": "The lab welcomes informal inquiries. Send a short description of your research interests, CV, recent transcript and contact information for three references. Check the separate instructions for advertised projects.",
+      "source": "https://janicebrahney.weebly.com/opportunities.html",
+      "sourceType": "Faculty",
+      "extra": [
+        {
+          "label": "University faculty directory",
+          "url": "https://uwrl.usu.edu/lro/people/"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "Janice.Brahney@usu.edu",
+      "fundingNote": "The lab lists research assistantships, teaching assistantships and fellowships as funding routes. Support outside the active calls is unconfirmed."
+    },
+    {
+      "id": "faculty-goldstein",
+      "professor": "Thalia R. Goldstein",
+      "university": "George Mason University",
+      "city": "Fairfax, VA",
+      "country": "USA",
+      "timezone": "America/New_York",
+      "lab": "Play, Learning, Arts, and Youth Lab",
+      "degrees": [
+        "MA",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Developmental psychology",
+        "Arts education"
+      ],
+      "description": "Studies children’s social and emotional development, play and learning through theatre and imagined experiences.",
+      "method": "Email welcome",
+      "contact": "Doctoral applicants may email to arrange a meeting before applying, typically in spring or early fall. Include a CV and a short paragraph on research interests and fit. The lab lists MA research interests separately and says PhD capacity varies.",
+      "source": "https://playlab.gmu.edu/prospective-students/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "Psychology faculty profile",
+          "url": "https://psychology.gmu.edu/people/tgoldste"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "tgoldste@gmu.edu",
+      "fundingNote": "Graduate funding for these routes is unconfirmed. The funded or for-credit roles described for undergraduates are separate."
+    },
+    {
+      "id": "faculty-frigon",
+      "professor": "Dominic Frigon",
+      "university": "McGill University",
+      "city": "Montréal, QC",
+      "country": "Canada",
+      "timezone": "America/Toronto",
+      "lab": "Frigon Lab",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Environment",
+        "Life sciences"
+      ],
+      "tags": [
+        "Wastewater treatment",
+        "Microbial ecology"
+      ],
+      "description": "Combines environmental engineering, process modeling and analysis of microbial communities in wastewater treatment.",
+      "method": "Email welcome",
+      "contact": "The faculty page invites MSc and PhD prospects to contact Frigon or apply to the department. Ask about project fit, capacity and funding for your intended intake. Follow the program’s separate application instructions.",
+      "source": "https://www.mcgill.ca/civil/dominic-frigon",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Civil Engineering MSc",
+          "url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-msc"
+        },
+        {
+          "label": "Civil Engineering PhD",
+          "url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-phd"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "dominic.frigon@mcgill.ca",
+      "fundingNote": "The wastewater emissions call has separate funding. Check support for any other project."
+    },
+    {
+      "id": "faculty-archie-huang",
+      "professor": "Archie Huang",
+      "university": "Concordia University",
+      "city": "Montréal, QC",
+      "country": "Canada",
+      "timezone": "America/Toronto",
+      "lab": "Department of Building, Civil, and Environmental Engineering",
+      "degrees": [
+        "MASc",
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Computer science"
+      ],
+      "tags": [
+        "Traffic modeling",
+        "Transportation analytics"
+      ],
+      "description": "Works on traffic forecasting, traffic-flow dynamics and machine learning for transport systems.",
+      "method": "Program first",
+      "contact": "Use the university profile’s supervision inquiry form. It identifies the thesis MASc and PhD in Civil Engineering. Check the program’s admission requirements and ask whether the group has a funded place for your term.",
+      "source": "https://www.concordia.ca/faculty/archie-huang.html",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Research website",
+          "url": "https://www.archiehuang.com/"
+        },
+        {
+          "label": "Supervision inquiry form",
+          "url": "https://forms.cloud.microsoft/r/XHzpdntLcE"
+        },
+        {
+          "label": "Earlier LinkedIn recruitment post",
+          "url": "https://www.linkedin.com/posts/archiehuang_student-recruitment-dr-archie-huang-activity-7430363588458020864-PrKQ"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "past": "Huang previously used LinkedIn to recruit thesis MASc and PhD students in transportation engineering.",
+      "fundingNote": "The current profile invites supervision inquiries. Confirm any specific funding offer before applying."
+    },
+    {
+      "id": "faculty-bowen-yi",
+      "professor": "Bowen Yi",
+      "university": "Polytechnique Montréal",
+      "city": "Montréal, QC",
+      "country": "Canada",
+      "timezone": "America/Toronto",
+      "lab": "Automatic control",
+      "degrees": [
+        "Master’s",
+        "PhD"
+      ],
+      "fields": [
+        "Engineering",
+        "Computer science"
+      ],
+      "tags": [
+        "Robotics",
+        "Control systems"
+      ],
+      "description": "Studies localization and navigation for teams of robots, nonlinear estimation and control of networked systems.",
+      "method": "Email welcome",
+      "contact": "Send a CV and academic transcripts to the address in the university call. Ask which intake and projects have room.",
+      "source": "https://www.polymtl.ca/expertises/en/multi-robotic-localization-and-navigation-yi-bowen",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Earlier LinkedIn recruitment with Jérôme Le Ny",
+          "url": "https://www.linkedin.com/posts/bwyi_fully-funded-phd-position-at-polytechnique-activity-7298862540762009600-CiSY"
+        },
+        {
+          "label": "Earlier LinkedIn lab launch",
+          "url": "https://www.linkedin.com/posts/bwyi_i-am-thrilled-to-announce-that-i-have-recently-activity-7158904446276567040-EWLK"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "bowen.yi@polymtl.ca",
+      "past": "Earlier LinkedIn notices recruited PhD students in control and robotics, including a call co-advised with Jérôme Le Ny.",
+      "fundingNote": "The separate university call describes funded places. The earlier LinkedIn notices are recruitment history."
+    },
+    {
+      "id": "faculty-rothenburger",
+      "professor": "Jamie Rothenburger",
+      "university": "University of Calgary",
+      "city": "Calgary, AB",
+      "country": "Canada",
+      "timezone": "America/Edmonton",
+      "lab": "Faculty of Veterinary Medicine",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences",
+        "Health sciences"
+      ],
+      "tags": [
+        "Wildlife health",
+        "Veterinary pathology"
+      ],
+      "description": "Examines wildlife health and disease ecology through veterinary pathology, epidemiology and One Health research.",
+      "method": "Email welcome",
+      "contact": "The university lists both graduate degrees as accepting inquiries. Email about current capacity and funding. The project PDF linked from the opportunities page refers to an earlier intake.",
+      "source": "https://grad.ucalgary.ca/future-students/supervisor/jamie-rothenburger",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Supervisor’s opportunities page",
+          "url": "https://jamierothenburger.ca/opportunities/"
+        },
+        {
+          "label": "University contact profile",
+          "url": "https://profiles.ucalgary.ca/jamie-rothenburger"
+        },
+        {
+          "label": "Earlier LinkedIn MSc call",
+          "url": "https://www.linkedin.com/posts/jamie-rothenburger_msc-opportunities-one-health-and-emerging-activity-7457921987286560768-is5p"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "jamie.rothenburger@ucalgary.ca",
+      "past": "The lab previously recruited for thesis MSc research on One Health and wildlife disease surveillance for September 2026.",
+      "fundingNote": "No new funded call for a later intake was confirmed."
+    },
+    {
+      "id": "faculty-xenopoulos",
+      "professor": "Maggie Xenopoulos",
+      "university": "Trent University",
+      "city": "Peterborough, ON",
+      "country": "Canada",
+      "timezone": "America/Toronto",
+      "lab": "Laboratory of Freshwater Ecology",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Environment",
+        "Life sciences"
+      ],
+      "tags": [
+        "Freshwater ecology",
+        "Aquatic biogeochemistry"
+      ],
+      "description": "Studies aquatic carbon and nutrients, food webs and how lakes and rivers respond to environmental change.",
+      "method": "Email welcome",
+      "contact": "Email with your research interests and background in ecology, environmental science, environmental chemistry or geography. The faculty page welcomes inquiries from prospective students.",
+      "source": "https://www.trentu.ca/biology/faculty-research/faculty/marguerite-xenopoulos",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Graduate project directory",
+          "url": "https://www.trentu.ca/els/current-research-opportunities/ecology-evolution-and-conservation"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "mxenopoulos@trentu.ca",
+      "past": "A previous freshwater ecology PhD notice named Xenopoulos and Paul Frost as co-supervisors. Its full description is marked 2024.",
+      "fundingNote": "Confirm which projects are recruiting and how they are funded for your intended intake."
+    },
+    {
+      "id": "faculty-lin-yang",
+      "professor": "Lin Yang",
+      "university": "University of Tasmania",
+      "city": "Hobart, TAS",
+      "country": "Australia",
+      "timezone": "Australia/Hobart",
+      "lab": "Tasmanian School of Business and Economics",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Consumer behavior",
+        "Responsible consumption"
+      ],
+      "description": "Studies consumer engagement on social media, marketing communication and responsible consumption.",
+      "method": "Email welcome",
+      "contact": "Check the university’s research degree entry requirements. Email Yang directly if you meet all requirements and want to discuss a PhD topic. Explain your external scholarship or funding status.",
+      "source": "https://discover.utas.edu.au/L.Yang/teaching",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Research degree information",
+          "url": "https://www.utas.edu.au/research/degrees/what-is-a-research-degree"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "L.Yang@utas.edu.au",
+      "fundingNote": "Yang reports limited funded capacity and primarily considers candidates who have already secured their own scholarship or external PhD funding."
+    },
+    {
+      "id": "faculty-medina",
+      "professor": "Iliana Medina",
+      "university": "University of Melbourne",
+      "city": "Melbourne, VIC",
+      "country": "Australia",
+      "timezone": "Australia/Melbourne",
+      "lab": "Behavioural Ecology and Macroevolution Group",
+      "degrees": [
+        "MSc",
+        "PhD"
+      ],
+      "fields": [
+        "Life sciences",
+        "Environment"
+      ],
+      "tags": [
+        "Behavioural ecology",
+        "Macroevolution"
+      ],
+      "description": "Studies animal behaviour, nesting and antipredator traits with fieldwork, experiments and comparative analysis.",
+      "method": "Email welcome",
+      "contact": "The lab welcomes MSc and PhD inquiries. Describe your interests and ask which projects are available for your term. Follow the degree-specific document instructions for any advertised call.",
+      "source": "https://biosciences.unimelb.edu.au/research/beam-group",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Lab director and team",
+          "url": "https://biosciences.unimelb.edu.au/research/beam-group/people"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "iliana.medina@unimelb.edu.au",
+      "past": "The page previously advertised 2026 PhD topics in insect defensive strategies and MSc topics in nest evolution and warning signals.",
+      "fundingNote": "The lab points to competitive university funding. Award, capacity and dates for a new intake remain to be confirmed."
+    },
+    {
+      "id": "faculty-hastings",
+      "professor": "Catherine Hastings",
+      "university": "Western Sydney University",
+      "city": "Parramatta, NSW",
+      "country": "Australia",
+      "timezone": "Australia/Sydney",
+      "lab": "Institute for Culture and Society",
+      "degrees": [
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Access to justice",
+        "Legal needs"
+      ],
+      "description": "Studies housing, homelessness and inequities in access to legal assistance.",
+      "method": "Past recruitment",
+      "contact": "The prior invitation to make contact was for the October 2026 scholarship call. Check the current university profile and any new research degree announcements.",
+      "source": "https://lawfoundation.net.au/news/phd-scholarship-offered-in-partnership-with-western-sydney-university/",
+      "sourceType": "Lab",
+      "extra": [
+        {
+          "label": "University profile",
+          "url": "https://researchers.westernsydney.edu.au/en/persons/catherine-hastings/"
+        },
+        {
+          "label": "Earlier LinkedIn recruitment",
+          "url": "https://www.linkedin.com/posts/c-hastings_phd-scholarship-application-information-activity-7500356592362717184-NBQp"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "past": "The ARC and Law and Justice Foundation project recruited a domestic PhD candidate for January 2027. The final application deadline was October 31, 2026."
+    },
+    {
+      "id": "faculty-wellalage",
+      "professor": "Niro Wellalage",
+      "university": "Adelaide University",
+      "city": "Adelaide, SA",
+      "country": "Australia",
+      "timezone": "Australia/Adelaide",
+      "lab": "School of Accounting and Finance",
+      "degrees": [
+        "MPhil",
+        "PhD"
+      ],
+      "fields": [
+        "Social sciences"
+      ],
+      "tags": [
+        "Household finance",
+        "Retirement savings"
+      ],
+      "description": "Studies household and business finance, financial literacy and unequal access to retirement security.",
+      "method": "Email welcome",
+      "contact": "The university profile invites prospective research master’s and PhD applicants to email Wellalage to discuss availability. Ask about current capacity and the relevant university scholarship round.",
+      "source": "https://researchers.adelaide.edu.au/profile/niro.wellalage",
+      "sourceType": "University",
+      "extra": [
+        {
+          "label": "Earlier LinkedIn recruitment under Nirosha Wellalage",
+          "url": "https://www.linkedin.com/posts/nirosha-wellalage-20a9783b_research-scholarships-activity-7500490231805030400-6IyW"
+        }
+      ],
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "email": "niro.wellalage@adelaide.edu.au",
+      "past": "The 2026 Signature Research Theme call on financial literacy, gambling harm and retirement savings accepted PhD and MPhil applications through September 30.",
+      "fundingNote": "Current funding for an individual applicant is unconfirmed. The 2026 competition has ended."
     }
   ]
 }
